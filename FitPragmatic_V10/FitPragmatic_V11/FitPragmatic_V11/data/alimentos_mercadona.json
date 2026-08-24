@@ -1,0 +1,1999 @@
+{
+  "nombre_biblioteca": "FitPragmatic - Mercadona",
+  "version": 1,
+  "descripcion": "Catálogo inicial aportado por el usuario. Valores nutricionales, precios y prioridad pendientes de completar o verificar por producto.",
+  "total_productos": 141,
+  "productos": [
+    {
+      "id": "arroz_integral",
+      "nombre": "Arroz integral",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "quinoa_en_grano",
+      "nombre": "Quinoa en grano",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "quinoa_en_vasitos",
+      "nombre": "Quinoa en vasitos",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pasta_100_integral_penne",
+      "nombre": "Pasta 100% integral Penne",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pasta_100_integral_spaghetti",
+      "nombre": "Pasta 100% integral Spaghetti",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "noodles_de_arroz",
+      "nombre": "Noodles de arroz",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pasta_al_huevo",
+      "nombre": "Pasta al huevo",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "lentejas_rojas_secas",
+      "nombre": "Lentejas rojas secas",
+      "categoria": "Carbohidratos complejos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "lentejas_cocidas",
+      "nombre": "Lentejas cocidas",
+      "categoria": "Legumbres cocidas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "garbanzos_cocidos",
+      "nombre": "Garbanzos cocidos",
+      "categoria": "Legumbres cocidas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "mix_de_legumbres",
+      "nombre": "Mix de legumbres",
+      "categoria": "Legumbres cocidas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "batata",
+      "nombre": "Batata",
+      "categoria": "Tubérculos y hortalizas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "patata",
+      "nombre": "Patata",
+      "categoria": "Tubérculos y hortalizas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "maiz_dulce_en_lata",
+      "nombre": "Maíz dulce en lata",
+      "categoria": "Tubérculos y hortalizas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato",
+        "despensa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pan_100_integral",
+      "nombre": "Pan 100% integral",
+      "categoria": "Panes y cereales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pan_de_fibra_y_sesamo",
+      "nombre": "Pan de fibra y sésamo",
+      "categoria": "Panes y cereales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "crackers_de_espelta",
+      "nombre": "Crackers de espelta",
+      "categoria": "Panes y cereales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "copos_de_avena_extra_suaves",
+      "nombre": "Copos de avena extra suaves",
+      "categoria": "Panes y cereales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cereal_mix_0_azucares",
+      "nombre": "Cereal Mix 0% azúcares",
+      "categoria": "Panes y cereales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tostadas_integrales_tipo_wasa",
+      "nombre": "Tostadas integrales tipo Wasa",
+      "categoria": "Panes y cereales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "endibias",
+      "nombre": "Endibias",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "escarola",
+      "nombre": "Escarola",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "mezcla_gourmet",
+      "nombre": "Mezcla Gourmet",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "canonigos_y_rucula",
+      "nombre": "Canónigos y rúcula",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "rucula",
+      "nombre": "Rúcula",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "espinaca_baby",
+      "nombre": "Espinaca baby",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "sopa_juliana",
+      "nombre": "Sopa Juliana",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "preparado_jardinera",
+      "nombre": "Preparado \"Jardinera\"",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "preparado_3_vegetales",
+      "nombre": "Preparado \"3 Vegetales\"",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "preparado_paisana",
+      "nombre": "Preparado \"Paisana\"",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "ensalada_de_la_casa",
+      "nombre": "Ensalada de la casa",
+      "categoria": "Verduras frescas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "salteado_de_verduras",
+      "nombre": "Salteado de verduras",
+      "categoria": "Salteados y parrilladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "parrillada_de_verduras",
+      "nombre": "Parrillada de verduras",
+      "categoria": "Salteados y parrilladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "salteado_de_setas",
+      "nombre": "Salteado de setas",
+      "categoria": "Salteados y parrilladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "salteado_de_verduras_asadas",
+      "nombre": "Salteado de verduras asadas",
+      "categoria": "Salteados y parrilladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tomate_entero_pelado",
+      "nombre": "Tomate entero pelado",
+      "categoria": "Tomates y gazpachos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tomate_troceado",
+      "nombre": "Tomate troceado",
+      "categoria": "Tomates y gazpachos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tomate_triturado",
+      "nombre": "Tomate triturado",
+      "categoria": "Tomates y gazpachos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tomate_doble_concentrado",
+      "nombre": "Tomate doble concentrado",
+      "categoria": "Tomates y gazpachos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "gazpacho_fresco",
+      "nombre": "Gazpacho fresco",
+      "categoria": "Tomates y gazpachos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "salmorejo_fresco",
+      "nombre": "Salmorejo fresco",
+      "categoria": "Tomates y gazpachos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "mix_de_coliflor_brocoli_y_zanahoria",
+      "nombre": "Mix de coliflor, brócoli y zanahoria",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "zanahoria_en_rodajas",
+      "nombre": "Zanahoria en rodajas",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "zanahoria_baby",
+      "nombre": "Zanahoria baby",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pisto_de_verduras",
+      "nombre": "Pisto de verduras",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pimiento_rojo_y_verde_troceado",
+      "nombre": "Pimiento rojo y verde troceado",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "ajos_tiernos",
+      "nombre": "Ajos tiernos",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "esparrago_verde",
+      "nombre": "Espárrago verde",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "espinacas",
+      "nombre": "Espinacas",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "acelga",
+      "nombre": "Acelga",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "coles_de_bruselas",
+      "nombre": "Coles de Bruselas",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "alcachofa_troceada",
+      "nombre": "Alcachofa troceada",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cebolla_troceada",
+      "nombre": "Cebolla troceada",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "ajo_troceado",
+      "nombre": "Ajo troceado",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "coliflor",
+      "nombre": "Coliflor",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "brocoli",
+      "nombre": "Brócoli",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cardo",
+      "nombre": "Cardo",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "arroz_de_coliflor",
+      "nombre": "Arroz de coliflor",
+      "categoria": "Verduras congeladas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato",
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "judias_verdes_redondas",
+      "nombre": "Judías verdes redondas",
+      "categoria": "Verduras en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "judias_verdes_planas",
+      "nombre": "Judías verdes planas",
+      "categoria": "Verduras en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "zanahoria_en_tiras",
+      "nombre": "Zanahoria en tiras",
+      "categoria": "Verduras en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pimientos_en_tiras",
+      "nombre": "Pimientos en tiras",
+      "categoria": "Verduras en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pimientos_del_piquillo",
+      "nombre": "Pimientos del piquillo",
+      "categoria": "Verduras en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cardo_conserva",
+      "nombre": "Cardo",
+      "categoria": "Verduras en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "corazones_de_alcachofa",
+      "nombre": "Corazones de alcachofa",
+      "categoria": "Verduras en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "verdura"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "fruta_fresca_de_temporada",
+      "nombre": "Fruta fresca de temporada",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "aguacate",
+      "nombre": "Aguacate",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "fruta",
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "kiwi",
+      "nombre": "Kiwi",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "arandanos",
+      "nombre": "Arándanos",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "moras",
+      "nombre": "Moras",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "frambuesas",
+      "nombre": "Frambuesas",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "mix_de_frutos_rojos_congelados",
+      "nombre": "Mix de frutos rojos congelados",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "congelado",
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "mix_tropical_congelado",
+      "nombre": "Mix tropical congelado",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "congelado",
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pina_natural_en_rodajas_en_su_jugo",
+      "nombre": "Piña natural en rodajas en su jugo",
+      "categoria": "Fruta",
+      "supermercado": "Mercadona",
+      "tags": [
+        "fruta"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "claras_de_huevo_pasteurizadas",
+      "nombre": "Claras de huevo pasteurizadas",
+      "categoria": "Huevos y aves",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "huevos_cocidos",
+      "nombre": "Huevos cocidos",
+      "categoria": "Huevos y aves",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "huevos_frescos_camperos",
+      "nombre": "Huevos frescos camperos",
+      "categoria": "Huevos y aves",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tiras_de_pollo_asado",
+      "nombre": "Tiras de pollo asado",
+      "categoria": "Huevos y aves",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tiras_de_pollo_al_natural",
+      "nombre": "Tiras de pollo al natural",
+      "categoria": "Huevos y aves",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "jamon_de_trevelez",
+      "nombre": "Jamón de Trevélez",
+      "categoria": "Huevos y aves",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "filetes_de_caballa_en_aceite_de_oliva",
+      "nombre": "Filetes de caballa en aceite de oliva",
+      "categoria": "Pescados en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "filetes_de_melva_en_aceite_de_oliva",
+      "nombre": "Filetes de melva en aceite de oliva",
+      "categoria": "Pescados en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "salmon_al_natural",
+      "nombre": "Salmón al natural",
+      "categoria": "Pescados en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tacos_de_atun_en_aceite",
+      "nombre": "Tacos de atún en aceite",
+      "categoria": "Pescados en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "sardinillas_en_aceite_de_oliva",
+      "nombre": "Sardinillas en aceite de oliva",
+      "categoria": "Pescados en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "agujas_en_aceite_de_oliva",
+      "nombre": "Agujas en aceite de oliva",
+      "categoria": "Pescados en conserva",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "salmon_ahumado",
+      "nombre": "Salmón ahumado",
+      "categoria": "Ahumados y salazones",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "bacalao_ahumado",
+      "nombre": "Bacalao ahumado",
+      "categoria": "Ahumados y salazones",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "sardinas_ahumadas",
+      "nombre": "Sardinas ahumadas",
+      "categoria": "Ahumados y salazones",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "boquerones_en_vinagre",
+      "nombre": "Boquerones en vinagre",
+      "categoria": "Ahumados y salazones",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "anchoas",
+      "nombre": "Anchoas",
+      "categoria": "Ahumados y salazones",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "almejas_al_natural",
+      "nombre": "Almejas al natural",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "berberechos_al_natural",
+      "nombre": "Berberechos al natural",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "mejillones_al_natural",
+      "nombre": "Mejillones al natural",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "navajas_al_natural",
+      "nombre": "Navajas al natural",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "concha_fina_al_natural",
+      "nombre": "Concha fina al natural",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "despensa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pulpo_cocido",
+      "nombre": "Pulpo cocido",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "chatka_carne_de_cangrejo_real",
+      "nombre": "Chatka (carne de cangrejo real)",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "gambas_cocidas_congeladas",
+      "nombre": "Gambas cocidas congeladas",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "congelado",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tacos_de_bacalao_congelados",
+      "nombre": "Tacos de bacalao congelados",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "congelado",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "choco_congelado",
+      "nombre": "Choco congelado",
+      "categoria": "Mariscos y cefalópodos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "congelado",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "yogur_proteinas_natural",
+      "nombre": "Yogur +Proteínas natural",
+      "categoria": "Yogures y lácteos fermentados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "yogur_griego_natural",
+      "nombre": "Yogur griego natural",
+      "categoria": "Yogures y lácteos fermentados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "kefir_natural",
+      "nombre": "Kéfir natural",
+      "categoria": "Yogures y lácteos fermentados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_fresco_batido_proteinas",
+      "nombre": "Queso fresco batido +Proteínas",
+      "categoria": "Yogures y lácteos fermentados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_fresco_de_vaca",
+      "nombre": "Queso fresco de vaca",
+      "categoria": "Quesos frescos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_fresco_de_vaca_bajo_en_grasa",
+      "nombre": "Queso fresco de vaca bajo en grasa",
+      "categoria": "Quesos frescos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_fresco_de_cabra",
+      "nombre": "Queso fresco de cabra",
+      "categoria": "Quesos frescos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_de_burgos_natural",
+      "nombre": "Queso de Burgos natural",
+      "categoria": "Quesos frescos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "mozzarella_fresca",
+      "nombre": "Mozzarella fresca",
+      "categoria": "Quesos frescos",
+      "supermercado": "Mercadona",
+      "tags": [],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_feta",
+      "nombre": "Queso Feta",
+      "categoria": "Quesos frescos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "ricotta",
+      "nombre": "Ricotta",
+      "categoria": "Quesos frescos",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_tierno_de_cabra",
+      "nombre": "Queso tierno de cabra",
+      "categoria": "Quesos curados y semicurados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_havarti_en_lonchas",
+      "nombre": "Queso Havarti en lonchas",
+      "categoria": "Quesos curados y semicurados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_gouda_tierno_en_lonchas",
+      "nombre": "Queso Gouda tierno en lonchas",
+      "categoria": "Quesos curados y semicurados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_tierno_entrepinares",
+      "nombre": "Queso tierno Entrepinares",
+      "categoria": "Quesos curados y semicurados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_tierno_entrepinares_cremoso",
+      "nombre": "Queso tierno Entrepinares cremoso",
+      "categoria": "Quesos curados y semicurados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "queso_curado_entrepinares",
+      "nombre": "Queso curado Entrepinares",
+      "categoria": "Quesos curados y semicurados",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "guacamole_fresco",
+      "nombre": "Guacamole fresco",
+      "categoria": "Untables, salsas y cacao",
+      "supermercado": "Mercadona",
+      "tags": [],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "hummus_clasico",
+      "nombre": "Hummus clásico",
+      "categoria": "Untables, salsas y cacao",
+      "supermercado": "Mercadona",
+      "tags": [],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cacao_puro_en_polvo",
+      "nombre": "Cacao puro en polvo",
+      "categoria": "Untables, salsas y cacao",
+      "supermercado": "Mercadona",
+      "tags": [],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pistacho_natural_o_tostado",
+      "nombre": "Pistacho natural o tostado",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "almendra_natural_o_tostada",
+      "nombre": "Almendra natural o tostada",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "nuez_pecana",
+      "nombre": "Nuez pecana",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "anacardo_0_sal",
+      "nombre": "Anacardo 0% sal",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cocktail_de_frutos_secos_natural",
+      "nombre": "Cocktail de frutos secos natural",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cocktail_de_frutos_secos_0_sal",
+      "nombre": "Cocktail de frutos secos 0% sal",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "pipas_de_calabaza",
+      "nombre": "Pipas de calabaza",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cacahuete_en_polvo_proteinas",
+      "nombre": "Cacahuete en polvo +Proteínas",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "cacahuetes_tostados",
+      "nombre": "Cacahuetes tostados",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "semillas_de_chia",
+      "nombre": "Semillas de chía",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "semillas_de_lino_dorado",
+      "nombre": "Semillas de lino dorado",
+      "categoria": "Frutos secos y semillas",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "aceite_de_coco",
+      "nombre": "Aceite de coco",
+      "categoria": "Grasas y aceites",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "aceite_de_aguacate",
+      "nombre": "Aceite de aguacate",
+      "categoria": "Grasas y aceites",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "chocolate_negro_85",
+      "nombre": "Chocolate negro 85%",
+      "categoria": "Chocolates",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "chocolate_negro_72",
+      "nombre": "Chocolate negro 72%",
+      "categoria": "Chocolates",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "chocolate_negro_99",
+      "nombre": "Chocolate negro 99%",
+      "categoria": "Chocolates",
+      "supermercado": "Mercadona",
+      "tags": [
+        "grasa",
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "bebida_de_avena_sin_gluten",
+      "nombre": "Bebida de avena sin gluten",
+      "categoria": "Opciones vegetales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "carbohidrato"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "soja_texturizada_fina",
+      "nombre": "Soja texturizada fina",
+      "categoria": "Opciones vegetales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "seitan",
+      "nombre": "Seitán",
+      "categoria": "Opciones vegetales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    },
+    {
+      "id": "tofu_firme",
+      "nombre": "Tofu firme",
+      "categoria": "Opciones vegetales",
+      "supermercado": "Mercadona",
+      "tags": [
+        "proteina"
+      ],
+      "kcal_100g": null,
+      "proteina_100g": null,
+      "precio_aprox": null,
+      "prioridad_fitpragmatic": null,
+      "notas": ""
+    }
+  ]
+}

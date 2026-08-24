@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "explicaciones": [
+    {
+      "id": "rir",
+      "categoria": "Entrenamiento",
+      "titulo": "¿Qué significa RIR?",
+      "respuesta_corta": "RIR son las repeticiones que crees que aún podrías hacer antes del fallo.",
+      "explicacion": "Si terminas una serie y calculas que podrías hacer 2 repeticiones más con buena técnica, estás aproximadamente en RIR 2. Es una forma práctica de ajustar el esfuerzo sin entrenar al fallo en todas las series."
+    },
+    {
+      "id": "sobrecarga",
+      "categoria": "Entrenamiento",
+      "titulo": "¿Por qué hay que progresar?",
+      "respuesta_corta": "Porque el cuerpo necesita un estímulo que avance con el tiempo.",
+      "explicacion": "Progresar no significa añadir peso cada día. También puedes mejorar repeticiones, técnica, rango de movimiento o control. Cuando completas el rango previsto con margen, aumentas poco a poco."
+    },
+    {
+      "id": "descanso_series",
+      "categoria": "Entrenamiento",
+      "titulo": "¿Por qué descansar entre series?",
+      "respuesta_corta": "Para recuperar suficiente capacidad y que la siguiente serie siga siendo de calidad.",
+      "explicacion": "Los ejercicios grandes suelen necesitar más descanso que los aislamientos. Recortar descansos solo para cansarte más puede hacer que rindas peor sin aportar un beneficio proporcional."
+    },
+    {
+      "id": "z2",
+      "categoria": "Running",
+      "titulo": "¿Qué es correr en Z2?",
+      "respuesta_corta": "Es correr a intensidad fácil y sostenible, normalmente pudiendo mantener conversación.",
+      "explicacion": "La Z2 permite acumular minutos y kilómetros con menos fatiga que correr siempre rápido. Para la mayoría, la sensación y el test de conversación son más útiles que obsesionarse con un número exacto."
+    },
+    {
+      "id": "series",
+      "categoria": "Running",
+      "titulo": "¿Para qué sirven las series?",
+      "respuesta_corta": "Para practicar ritmos más altos en bloques que puedes controlar.",
+      "explicacion": "Alternar tramos rápidos con recuperación permite acumular trabajo de calidad sin intentar sostener un ritmo exigente durante toda la sesión."
+    },
+    {
+      "id": "long_run",
+      "categoria": "Running",
+      "titulo": "¿Por qué la tirada larga suele ser fácil?",
+      "respuesta_corta": "Porque su función principal es acumular resistencia, no demostrar tu ritmo máximo.",
+      "explicacion": "Si conviertes cada tirada larga en una carrera, la fatiga puede dispararse. La mayoría del tiempo debería sentirse controlado."
+    },
+    {
+      "id": "proteina",
+      "categoria": "Nutrición",
+      "titulo": "¿Por qué meter proteína en las comidas?",
+      "respuesta_corta": "Ayuda a mantener y construir masa muscular y suele mejorar la saciedad.",
+      "explicacion": "No hace falta que cada comida sea perfecta ni comprar suplementos. Huevos, pollo, lácteos, legumbres, pescado, soja o tofu pueden cubrirla con alimentos normales."
+    },
+    {
+      "id": "carbohidratos",
+      "categoria": "Nutrición",
+      "titulo": "¿Por qué no hay que tener miedo a los carbohidratos?",
+      "respuesta_corta": "Son una fuente útil de energía y pueden encajar perfectamente en una dieta saludable.",
+      "explicacion": "Arroz, patata, pasta, avena, pan o legumbres pueden facilitar el entrenamiento y hacer las comidas más sostenibles. Lo importante es el conjunto y las cantidades."
+    },
+    {
+      "id": "definicion",
+      "categoria": "Nutrición",
+      "titulo": "¿Qué significa realmente definición?",
+      "respuesta_corta": "Perder grasa intentando conservar el máximo músculo posible.",
+      "explicacion": "No requiere entrenamientos mágicos de muchas repeticiones. Mantener fuerza, proteína suficiente, actividad y un déficit energético razonable suele ser una estrategia más lógica."
+    },
+    {
+      "id": "batch",
+      "categoria": "Nutrición",
+      "titulo": "¿Por qué funciona el batch cooking?",
+      "respuesta_corta": "Reduce decisiones, tiempo y la probabilidad de acabar comiendo cualquier cosa por falta de preparación.",
+      "explicacion": "Cocinar varias bases de una vez —proteína, carbohidrato y verduras— permite combinar comidas durante varios días sin cocinar desde cero en cada ocasión."
+    },
+    {
+      "id": "peso_diario",
+      "categoria": "Progreso",
+      "titulo": "¿Por qué el peso cambia de un día a otro?",
+      "respuesta_corta": "Agua, comida, sal, glucógeno y digestión pueden mover la báscula sin que hayas ganado o perdido esa cantidad de grasa.",
+      "explicacion": "Por eso una tendencia de varios días o semanas suele ser más útil que reaccionar a una sola medición."
+    },
+    {
+      "id": "constancia",
+      "categoria": "Hábitos",
+      "titulo": "¿Por qué FitPragmatic premia constancia y no perfección?",
+      "respuesta_corta": "Porque un plan que sobreviva a semanas normales vale más que uno perfecto durante cinco días.",
+      "explicacion": "Viajes, enfermedad, trabajo o compromisos ocurren. La idea es volver al plan, ajustarlo cuando sea necesario y evitar el pensamiento de todo o nada."
+    }
+  ],
+  "libros": [
+    {
+      "titulo": "Meditaciones",
+      "autor": "Marco Aurelio",
+      "categoria": "Estoicismo",
+      "que_aporta": [
+        "perspectiva",
+        "autocontrol",
+        "deber",
+        "aceptación"
+      ],
+      "idea_fitpragmatic": "Céntrate en la conducta que depende de ti hoy, no en controlar el resultado final."
+    },
+    {
+      "titulo": "Enquiridión",
+      "autor": "Epicteto",
+      "categoria": "Estoicismo",
+      "que_aporta": [
+        "control",
+        "responsabilidad",
+        "resiliencia"
+      ],
+      "idea_fitpragmatic": "Separa lo que puedes controlar —entrenar, cocinar, dormir— de lo que no."
+    },
+    {
+      "titulo": "Cartas a Lucilio",
+      "autor": "Séneca",
+      "categoria": "Estoicismo",
+      "que_aporta": [
+        "uso del tiempo",
+        "moderación",
+        "amistad",
+        "carácter"
+      ],
+      "idea_fitpragmatic": "Protege tu tiempo y deja de esperar el momento perfecto para empezar."
+    },
+    {
+      "titulo": "El hombre en busca de sentido",
+      "autor": "Viktor Frankl",
+      "categoria": "Sentido y resiliencia",
+      "que_aporta": [
+        "propósito",
+        "responsabilidad",
+        "resiliencia"
+      ],
+      "idea_fitpragmatic": "Un objetivo con significado suele resistir mejor que uno basado solo en motivación momentánea."
+    },
+    {
+      "titulo": "Hábitos atómicos",
+      "autor": "James Clear",
+      "categoria": "Hábitos",
+      "que_aporta": [
+        "sistemas",
+        "entorno",
+        "identidad",
+        "consistencia"
+      ],
+      "idea_fitpragmatic": "Haz que la conducta correcta sea fácil de repetir: comida preparada, ropa lista y horario definido."
+    },
+    {
+      "titulo": "Deep Work",
+      "autor": "Cal Newport",
+      "categoria": "Productividad",
+      "que_aporta": [
+        "foco",
+        "distracciones",
+        "trabajo profundo"
+      ],
+      "idea_fitpragmatic": "Reserva bloques sin interrupciones para las cosas importantes, incluido tu entrenamiento si es una prioridad."
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "faq": [
+    {
+      "categoria": "Primeros pasos",
+      "pregunta": "¿Qué es FitPragmatic?",
+      "respuesta": "Una plataforma de hábitos, entrenamiento, nutrición y aprendizaje práctico. Su objetivo es ayudarte a construir una vida físicamente activa, mentalmente sólida y sostenible sin convertir la salud en una obsesión."
+    },
+    {
+      "categoria": "Primeros pasos",
+      "pregunta": "¿Por dónde empiezo?",
+      "respuesta": "Crea tu perfil, completa objetivo, nivel, días disponibles y preferencia deportiva. Después revisa la rutina recomendada, descubre tu idea del día y registra tus sesiones."
+    },
+    {
+      "categoria": "Perfil",
+      "pregunta": "¿Puedo cambiar mi foto y mi nombre?",
+      "respuesta": "Sí. En Mi perfil puedes cambiar avatar, nombre visible, bio, ciudad y otros datos."
+    },
+    {
+      "categoria": "Perfil",
+      "pregunta": "¿Qué diferencia hay entre nombre y usuario?",
+      "respuesta": "El nombre es lo que quieres mostrar. El nombre de usuario es un identificador corto pensado para amigos, grupos y foro cuando activemos las cuentas online."
+    },
+    {
+      "categoria": "Entrenamiento",
+      "pregunta": "¿La rutina recomendada es obligatoria?",
+      "respuesta": "No. Es una propuesta basada en tus días, nivel, objetivo y enfoque. Puedes elegir cualquier rutina que encaje mejor contigo."
+    },
+    {
+      "categoria": "Entrenamiento",
+      "pregunta": "¿Qué hago si estoy muy cansado?",
+      "respuesta": "Reduce accesorios, volumen o intensidad antes de abandonar toda la sesión. Si hay enfermedad, dolor importante o fatiga persistente, prioriza recuperación."
+    },
+    {
+      "categoria": "Entrenamiento",
+      "pregunta": "¿Por qué no me castiga con sprints por faltar?",
+      "respuesta": "Porque el ejercicio no debería convertirse en castigo. Las tarjetas amarillas pueden llevar a un reto de vuelta, pero nunca a añadir trabajo intenso cuando no estás recuperado."
+    },
+    {
+      "categoria": "Entrenamiento",
+      "pregunta": "¿Qué significa RIR?",
+      "respuesta": "Son las repeticiones que calculas que aún podrías hacer antes de llegar al fallo."
+    },
+    {
+      "categoria": "Running",
+      "pregunta": "¿Cómo sé si estoy en Z2?",
+      "respuesta": "Como referencia práctica, deberías poder mantener conversación y sentir que el esfuerzo es sostenible. El reloj es una ayuda, no una verdad absoluta."
+    },
+    {
+      "categoria": "Running",
+      "pregunta": "¿Tengo que correr rápido todas las semanas?",
+      "respuesta": "No. La mayoría de corredores se benefician de bastante trabajo fácil y una cantidad menor de sesiones exigentes bien colocadas."
+    },
+    {
+      "categoria": "Nutrición",
+      "pregunta": "¿FitPragmatic me obliga a comprar suplementos?",
+      "respuesta": "No. La prioridad son alimentos normales, accesibles y una dieta sostenible."
+    },
+    {
+      "categoria": "Nutrición",
+      "pregunta": "¿Las calorías son exactas?",
+      "respuesta": "No siempre. Cuando una receta no tiene cantidades suficientes, FitPragmatic evita inventar una cifra exacta. Las estimaciones se presentan como aproximadas."
+    },
+    {
+      "categoria": "Nutrición",
+      "pregunta": "¿Puedo adelgazar comiendo carbohidratos?",
+      "respuesta": "Sí. Arroz, patata, pasta, pan, avena y legumbres pueden formar parte de una alimentación para perder grasa. Lo importante es el conjunto de la dieta y el balance energético."
+    },
+    {
+      "categoria": "Constancia",
+      "pregunta": "¿Qué es una pausa justificada?",
+      "respuesta": "Un día que no cumples por una razón real como enfermedad, lesión, viaje, trabajo, estudios o un compromiso importante. La app registra la realidad sin borrar todo tu progreso."
+    },
+    {
+      "categoria": "Constancia",
+      "pregunta": "¿Pierdo todo si rompo la racha?",
+      "respuesta": "No. Se distingue entre racha actual y días totales de constancia. Un día malo no borra meses de trabajo."
+    },
+    {
+      "categoria": "Filosofía",
+      "pregunta": "¿Todas las frases son citas literales?",
+      "respuesta": "No. La mayoría son reflexiones originales de FitPragmatic inspiradas en la trayectoria o filosofía de un referente. Solo se presentan como citas cuando están marcadas como verificadas."
+    },
+    {
+      "categoria": "Filosofía",
+      "pregunta": "¿Qué significa 'mens sana in corpore sano' aquí?",
+      "respuesta": "Que la preparación física y mental forman un sistema. Entrenar, dormir, relacionarte, pensar con claridad y cuidar tu salud no son compartimentos completamente separados."
+    },
+    {
+      "categoria": "Salud",
+      "pregunta": "¿FitPragmatic diagnostica lesiones?",
+      "respuesta": "No. La enciclopedia puede explicar molestias y señales de alarma, pero no sustituye una valoración médica, fisioterapéutica o psicológica."
+    },
+    {
+      "categoria": "Salud",
+      "pregunta": "¿Qué hago si un ejercicio produce dolor agudo?",
+      "respuesta": "Detén ese movimiento y no intentes demostrar dureza. Si el dolor es fuerte, persiste, aparece tras un trauma o se acompaña de pérdida de fuerza, deformidad u otros signos importantes, consulta."
+    },
+    {
+      "categoria": "Mente",
+      "pregunta": "¿Por qué me pregunta por mi estado de ánimo?",
+      "respuesta": "Porque estrés, sueño, tristeza, frustración o motivación pueden modificar percepción de esfuerzo, atención y decisiones. El mood sirve para contextualizar, no para diagnosticar."
+    },
+    {
+      "categoria": "Mente",
+      "pregunta": "¿Un mal día significa que debo saltarme el entrenamiento?",
+      "respuesta": "No necesariamente. A veces moverte ayuda; otras veces conviene reducir la sesión. La idea es adaptar con criterio, no obedecer automáticamente a cada emoción."
+    },
+    {
+      "categoria": "Foro",
+      "pregunta": "¿Qué se puede debatir?",
+      "respuesta": "Entrenamiento, nutrición, disciplina, familia, relaciones, sociedad, hábitos y filosofía. Se aceptan posturas fuertes, pero no amenazas, acoso ni ataques personales o a grupos."
+    },
+    {
+      "categoria": "Foro",
+      "pregunta": "¿Cómo reporto un error o contenido problemático?",
+      "respuesta": "Usa el Buzón de ayuda y elige Error, Contenido, Foro o Privacidad."
+    },
+    {
+      "categoria": "Privacidad",
+      "pregunta": "¿Los perfiles actuales son cuentas reales?",
+      "respuesta": "En esta versión siguen funcionando en modo local. El paquete incluye la estructura para migrar a Supabase y usar autenticación y datos separados por usuario antes del lanzamiento público."
+    },
+    {
+      "categoria": "Privacidad",
+      "pregunta": "¿Debo poner datos personales reales?",
+      "respuesta": "No es necesario. Puedes usar solo nombre visible o alias. Evita publicar datos sensibles en el foro."
+    },
+    {
+      "categoria": "Errores",
+      "pregunta": "La app no abre, ¿qué hago?",
+      "respuesta": "Comprueba que estás dentro de la carpeta correcta y ejecuta 'py -m streamlit run app.py'. Si aparece un mensaje rojo, copia el texto y envíalo desde el buzón de ayuda."
+    },
+    {
+      "categoria": "Errores",
+      "pregunta": "La pantalla se ha quedado rara después de actualizar.",
+      "respuesta": "Haz una recarga completa del navegador y vuelve a iniciar Streamlit. Si sigue ocurriendo, usa el diagnóstico de Personalizar y adjunta el error en el buzón."
+    },
+    {
+      "categoria": "Comunidad",
+      "pregunta": "¿Habrá amigos, grupos y rankings?",
+      "respuesta": "Sí. La arquitectura pública está planteada para perfiles, amigos, grupos, retos y foro online. Esas funciones deben apoyarse en una base de datos real para ser seguras y persistentes."
+    },
+    {
+      "categoria": "Actualizaciones",
+      "pregunta": "¿Cómo sé qué ha cambiado?",
+      "respuesta": "La sección de Ayuda incluye un registro de novedades y versión."
+    },
+    {
+      "categoria": "Actualizaciones",
+      "pregunta": "¿Puedo proponer una función?",
+      "respuesta": "Sí. En el Buzón selecciona 'Sugerencia' y explica qué problema resolvería."
+    }
+  ],
+  "canales": [
+    "Error técnico",
+    "Sugerencia",
+    "Entrenamiento",
+    "Nutrición",
+    "Contenido",
+    "Foro / moderación",
+    "Cuenta / perfil",
+    "Privacidad",
+    "Otro"
+  ]
+}
