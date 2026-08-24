@@ -1,4 +1,0 @@
-streamlit>=1.55,<2
-pandas>=2.0
-pillow>=10.0
-supabase>=2.10,<3
