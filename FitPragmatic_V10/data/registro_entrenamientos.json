@@ -1,0 +1,217 @@
+{
+  "nombre_biblioteca": "FitPragmatic - Registro de entrenamientos",
+  "version": 1,
+  "descripcion": "Historial real de sesiones. Se mantiene separado de las rutinas base para poder comparar progresión, cargas, volumen y rendimiento con el tiempo.",
+  "sesiones": [
+    {
+      "fecha": "2026-05-04",
+      "tipo": "natacion_running",
+      "titulo": "Natación + carrera",
+      "actividades": [
+        {
+          "actividad": "Natación",
+          "distancia_m": 325
+        },
+        {
+          "actividad": "Carrera",
+          "distancia_km": 2.05,
+          "ritmo_min_km": "4:36"
+        }
+      ],
+      "notas": ""
+    },
+    {
+      "fecha": "2026-05-05",
+      "tipo": "fuerza",
+      "titulo": "Pierna + core",
+      "grupo_muscular": [
+        "pierna",
+        "core"
+      ],
+      "ejercicios": [
+        {
+          "nombre": "Prensa de pierna",
+          "series": [
+            {
+              "repeticiones": 12,
+              "peso_kg": 60
+            },
+            {
+              "repeticiones": 12,
+              "peso_kg": 60
+            },
+            {
+              "repeticiones": 12,
+              "peso_kg": 60
+            }
+          ]
+        },
+        {
+          "nombre": "Sentadilla",
+          "series": [
+            {
+              "repeticiones": 6,
+              "peso_kg": 42
+            },
+            {
+              "repeticiones": 6,
+              "peso_kg": 37
+            },
+            {
+              "repeticiones": 8,
+              "peso_kg": 37
+            }
+          ],
+          "notas": "La última serie se realizó a 8 repeticiones."
+        },
+        {
+          "nombre": "Curl de pierna",
+          "series": [
+            {
+              "repeticiones": 10,
+              "peso_kg": 52.3
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg": 52.3
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg": 52.3
+            }
+          ]
+        },
+        {
+          "nombre": "Zancada con mancuernas",
+          "series": [
+            {
+              "repeticiones_por_pierna": 10,
+              "peso_kg_por_lado": 12.5
+            },
+            {
+              "repeticiones_por_pierna": 10,
+              "peso_kg_por_lado": 12.5
+            },
+            {
+              "repeticiones_por_pierna": 10,
+              "peso_kg_por_lado": 12.5
+            }
+          ]
+        },
+        {
+          "nombre": "Gemelos con mancuernas",
+          "series": [
+            {
+              "repeticiones": 10,
+              "peso_kg_por_lado": 15
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg_por_lado": 15
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg_por_lado": 15
+            }
+          ]
+        },
+        {
+          "nombre": "Plancha",
+          "series": 3,
+          "duracion_por_serie": "1 minuto",
+          "notas": "Interpretado de '3x1'."
+        },
+        {
+          "nombre": "Elevaciones de pierna",
+          "series": [
+            {
+              "repeticiones": 10
+            },
+            {
+              "repeticiones": 10
+            },
+            {
+              "repeticiones": 10
+            }
+          ]
+        },
+        {
+          "nombre": "Abdominales con peso",
+          "series": [
+            {
+              "repeticiones": 15
+            },
+            {
+              "repeticiones": 15
+            },
+            {
+              "repeticiones": 15
+            }
+          ],
+          "peso_kg": null
+        }
+      ]
+    },
+    {
+      "fecha": "2026-05-06",
+      "tipo": "fuerza",
+      "titulo": "Pecho",
+      "grupo_muscular": [
+        "pecho"
+      ],
+      "ejercicios": [
+        {
+          "nombre": "Press banca",
+          "series": [
+            {
+              "repeticiones": 10,
+              "peso_kg": 40
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg": 40
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg": 40
+            }
+          ]
+        },
+        {
+          "nombre": "Press inclinado con mancuernas",
+          "series": [
+            {
+              "repeticiones": 10,
+              "peso_kg_por_mancuerna": 15
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg_por_mancuerna": 15
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg_por_mancuerna": 15
+            }
+          ]
+        },
+        {
+          "nombre": "Aperturas con mancuernas",
+          "series": [
+            {
+              "repeticiones": 10,
+              "peso_kg_por_mancuerna": 12.5
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg_por_mancuerna": 12.5
+            },
+            {
+              "repeticiones": 10,
+              "peso_kg_por_mancuerna": 12.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

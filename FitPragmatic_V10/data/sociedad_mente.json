@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "manifiesto": {
+    "titulo": "Mens sana in corpore sano",
+    "subtitulo": "Mente y cuerpo no compiten por prioridad: se sostienen mutuamente.",
+    "texto": "FitPragmatic parte de una idea sencilla: preparar el cuerpo sin cuidar la mente deja el sistema incompleto, y hablar de bienestar mental mientras se abandona sueño, movimiento, alimentación y relaciones también. La preparación física y mental merece un lugar estable en la vida porque aumenta capacidad para trabajar, estudiar, cuidar a otros, disfrutar del ocio y atravesar etapas difíciles. No significa convertir el autocuidado en obsesión.",
+    "pilares": [
+      "Movimiento",
+      "Fuerza",
+      "Sueño",
+      "Nutrición",
+      "Salud mental",
+      "Familia y vínculos",
+      "Propósito",
+      "Descanso"
+    ]
+  },
+  "articulos": [
+    {
+      "titulo": "El estado de ánimo también entrena contigo",
+      "categoria": "Mente y cuerpo",
+      "tesis": "Estrés, ansiedad, tristeza, irritabilidad o entusiasmo pueden cambiar percepción de esfuerzo, concentración, sueño, apetito y ganas de entrenar. No conviene obedecer ciegamente cada emoción ni ignorarla.",
+      "practica": [
+        "Registra tu mood antes de entrenar.",
+        "Si la cabeza está saturada, reduce complejidad antes que abandonar todo.",
+        "Si el malestar persiste, trata el problema mental como salud real, no como falta de carácter."
+      ],
+      "fuentes": [
+        "IOC athlete mental health",
+        "CDC stress",
+        "WHO physical activity"
+      ]
+    },
+    {
+      "titulo": "Mens sana in corpore sano: una prioridad vital, no una obsesión",
+      "categoria": "Filosofía práctica",
+      "tesis": "El entrenamiento puede darte energía, capacidad física y estructura; el bienestar mental puede ayudarte a sostener hábitos, manejar presión y relacionarte mejor. Cuidar ambos es una inversión en autonomía.",
+      "practica": [
+        "No sacrifiques sueño crónicamente para entrenar.",
+        "No sacrifiques relaciones importantes para mantener una rutina perfecta.",
+        "No abandones movimiento durante meses porque no puedas entrenar idealmente."
+      ]
+    },
+    {
+      "titulo": "Familia, vínculos y estabilidad",
+      "categoria": "Sociedad y valores",
+      "tesis": "La evidencia sanitaria es sólida sobre la importancia de conexiones sociales de calidad. Mucha gente encuentra estructura, responsabilidad, identidad y apoyo en una familia estable. La idea de 'familia tradicional' añade una dimensión cultural y moral que puede defenderse y debatirse, pero no debería utilizarse para despreciar a personas de otras estructuras familiares.",
+      "practica": [
+        "Prioriza tiempo sin pantallas con personas importantes.",
+        "Cumple responsabilidades familiares.",
+        "Construye relaciones estables, seguras y recíprocas.",
+        "Debate modelos familiares con argumentos, no con ataques personales."
+      ],
+      "fuentes": [
+        "WHO social connection",
+        "US Surgeon General social connection"
+      ]
+    },
+    {
+      "titulo": "Cuando tu único ocio es fiesta",
+      "categoria": "Sociedad y hábitos",
+      "tesis": "Salir de fiesta no es incompatible con estar sano. El problema aparece cuando casi todo el ocio depende de alcohol, noches cortas, gasto impulsivo y recuperación constante. Ese entorno puede competir directamente con objetivos físicos, estudios, trabajo y relaciones.",
+      "practica": [
+        "Mantén planes sociales que no dependan de beber.",
+        "Decide antes de salir cuánto estás dispuesto a sacrificar al día siguiente.",
+        "No confundas pertenecer al grupo con copiar todos sus hábitos."
+      ],
+      "fuentes": [
+        "CDC alcohol",
+        "CDC sleep"
+      ]
+    },
+    {
+      "titulo": "Alcohol, sueño y decisiones",
+      "categoria": "Salud y sociedad",
+      "tesis": "El consumo excesivo de alcohol aumenta riesgos de lesiones, violencia, problemas de relación y conductas sexuales sin protección, y puede perjudicar el sueño. La idea FitPragmatic no es moralizar: es hacer visible el coste real de la decisión.",
+      "practica": [
+        "Cuanto menos alcohol, menor riesgo.",
+        "No conduzcas ni tomes decisiones de alto riesgo bajo sus efectos.",
+        "Si beber es imprescindible para cada plan social, revisa el patrón."
+      ],
+      "fuentes": [
+        "CDC alcohol",
+        "CDC sleep"
+      ]
+    },
+    {
+      "titulo": "Sexo, valores y salud",
+      "categoria": "Sociedad y valores",
+      "tesis": "Tener sexo casual no es por sí solo un problema de salud. Tampoco existe una obligación de vivirlo. Lo relevante para salud son consentimiento, protección, sustancias, posibles infecciones o embarazos y cómo la conducta encaja con tus valores y bienestar.",
+      "practica": [
+        "Decide con consentimiento claro y preferiblemente sin intoxicación.",
+        "Usa protección adecuada.",
+        "Si una conducta se vuelve compulsiva o te deja peor de forma repetida, merece reflexión o apoyo."
+      ],
+      "fuentes": [
+        "CDC sexual risk",
+        "CDC alcohol"
+      ]
+    },
+    {
+      "titulo": "Tu círculo no decide por ti, pero sí te empuja",
+      "categoria": "Sociedad y hábitos",
+      "tesis": "Las normas del grupo cambian lo que sentimos como normal: entrenar, beber, dormir poco, gastar, comer o estudiar. La autonomía consiste en poder pertenecer sin renunciar a todas tus prioridades.",
+      "practica": [
+        "Busca al menos una persona con hábitos compatibles con tus objetivos.",
+        "Propón planes alternativos.",
+        "Aprende a decir 'hoy no' sin dar un discurso."
+      ]
+    },
+    {
+      "titulo": "Disciplina sin convertirte en esclavo de la disciplina",
+      "categoria": "Filosofía práctica",
+      "tesis": "La disciplina sirve cuando amplía tu libertad y capacidad. Si una rutina provoca culpa intensa, aislamiento, lesión recurrente o incapacidad para adaptarte a una enfermedad o evento familiar, puede haberse convertido en rigidez.",
+      "practica": [
+        "Diferencia compromiso de compulsión.",
+        "Permite pausas justificadas.",
+        "Revisa un objetivo si ya no cabe en tu vida real."
+      ]
+    }
+  ],
+  "reflexiones": [
+    {
+      "autor": "Marco Aurelio",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "Una mente ordenada no elimina el cansancio del cuerpo, pero evita convertir cada dificultad en una catástrofe."
+    },
+    {
+      "autor": "Epicteto",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "No controlas cada emoción que aparece; sí puedes decidir qué conducta merece gobernar."
+    },
+    {
+      "autor": "Séneca",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "La vida se empobrece cuando entregas todo tu tiempo a estímulos y no reservas nada para construirte."
+    },
+    {
+      "autor": "Viktor Frankl",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "Un esfuerzo se sostiene mejor cuando está unido a un para qué que importa de verdad."
+    },
+    {
+      "autor": "David Goggins",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "La dureza útil empieza por dejar de mentirte sobre tus excusas, no por ignorar el daño real."
+    },
+    {
+      "autor": "Rafael Nadal",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "El siguiente punto importa más que el lamento por el anterior."
+    },
+    {
+      "autor": "Simone Biles",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "Cuidar tu mente y tu seguridad no te hace menos competitivo; puede ser lo que te permita volver."
+    },
+    {
+      "autor": "Eliud Kipchoge",
+      "tipo": "Paráfrasis FitPragmatic",
+      "texto": "Los grandes objetivos caben dentro de una vida sencilla cuando la constancia hace el trabajo."
+    }
+  ],
+  "debates_semilla": [
+    "¿La disciplina es más importante que la motivación?",
+    "¿Qué papel debería tener una familia estable en una vida saludable?",
+    "¿Normalizamos demasiado el alcohol en la vida social?",
+    "¿La cultura de fiesta perjudica nuestros objetivos o depende solo del autocontrol?",
+    "¿Se puede buscar alto rendimiento sin caer en obsesión?",
+    "¿Las redes sociales ayudan a mejorar o alimentan comparación constante?",
+    "¿Es mejor entrenar 3 días sostenibles que planear 6 y fallar 3?",
+    "¿Cómo hablar de sexo casual sin moralizar y sin ignorar riesgos?",
+    "¿Tenemos demasiado ocio pasivo y poca comunidad real?",
+    "¿Debería la preparación mental enseñarse igual que la física?"
+  ]
+}

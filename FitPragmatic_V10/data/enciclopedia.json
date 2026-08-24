@@ -1,0 +1,2583 @@
+{
+  "version": 1,
+  "nota_seguridad": "La enciclopedia es educativa y no diagnostica. Las entradas de molestias incluyen señales de alarma generales. Ante síntomas graves, nuevos o persistentes debe buscarse valoración profesional.",
+  "total": 184,
+  "entradas": [
+    {
+      "id": "rir",
+      "termino": "RIR",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Repeticiones en recámara: cuántas repeticiones crees que todavía podrías hacer con técnica aceptable.",
+      "por_que_importa": "Ayuda a regular intensidad sin entrenar al fallo todo el tiempo.",
+      "que_hacer": "Usa RIR 2-3 como referencia habitual y acércate más al fallo solo cuando tenga sentido.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "rpe",
+      "termino": "RPE",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Escala subjetiva de esfuerzo, normalmente de 1 a 10.",
+      "por_que_importa": "Permite adaptar una sesión a cómo llegas ese día.",
+      "que_hacer": "RPE 7-8 suele equivaler a trabajo exigente pero controlable.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "fallo_muscular",
+      "termino": "Fallo muscular",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Punto en el que no puedes completar otra repetición con técnica razonable.",
+      "por_que_importa": "Puede aumentar fatiga y no es obligatorio para progresar.",
+      "que_hacer": "Reserva el fallo para ejercicios seguros y momentos concretos.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "sobrecarga_progresiva",
+      "termino": "Sobrecarga progresiva",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Aumento gradual del estímulo con carga, repeticiones, series, técnica o rango.",
+      "por_que_importa": "El cuerpo necesita una razón para adaptarse.",
+      "que_hacer": "Mejora una variable cada vez y registra lo que haces.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "volumen",
+      "termino": "Volumen",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Cantidad total de trabajo realizado.",
+      "por_que_importa": "Demasiado poco puede no estimular; demasiado puede dificultar recuperación.",
+      "que_hacer": "Aumenta poco a poco y observa rendimiento, sueño y molestias.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "intensidad",
+      "termino": "Intensidad",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Puede referirse al peso relativo, esfuerzo o velocidad del ejercicio.",
+      "por_que_importa": "Cambia el tipo de estímulo y la fatiga.",
+      "que_hacer": "No confundas 'duro' con 'mejor'; usa la intensidad adecuada al objetivo.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "frecuencia",
+      "termino": "Frecuencia",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Número de veces que entrenas un músculo o capacidad en un periodo.",
+      "por_que_importa": "Distribuir el trabajo puede mejorar calidad y adherencia.",
+      "que_hacer": "Elige una frecuencia sostenible antes que una perfecta sobre el papel.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "densidad_de_entrenamiento",
+      "termino": "Densidad de entrenamiento",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Trabajo realizado por unidad de tiempo.",
+      "por_que_importa": "Descansos muy cortos suben fatiga y pueden bajar rendimiento.",
+      "que_hacer": "No recortes descansos si empeora claramente la técnica o la carga.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "descanso_entre_series",
+      "termino": "Descanso entre series",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Tiempo de recuperación antes de repetir un esfuerzo.",
+      "por_que_importa": "Afecta a fuerza, repeticiones y calidad de la siguiente serie.",
+      "que_hacer": "Compuestos suelen requerir más descanso que aislamientos.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "calentamiento",
+      "termino": "Calentamiento",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Preparación gradual del cuerpo y del gesto antes del trabajo principal.",
+      "por_que_importa": "Mejora preparación y permite comprobar cómo te encuentras.",
+      "que_hacer": "Haz movilidad específica, activación y series de aproximación sin fatigarte.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "series_de_aproximación",
+      "termino": "Series de aproximación",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Series ligeras previas a la carga de trabajo.",
+      "por_que_importa": "Preparan técnica y tejidos sin consumir demasiada energía.",
+      "que_hacer": "Sube la carga progresivamente con pocas repeticiones.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "serie_efectiva",
+      "termino": "Serie efectiva",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Serie suficientemente exigente como para contribuir de forma clara al estímulo.",
+      "por_que_importa": "No todas las series tienen el mismo valor.",
+      "que_hacer": "Busca calidad y proximidad razonable al fallo, no acumular series vacías.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "tempo",
+      "termino": "Tempo",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Velocidad con la que realizas las fases de una repetición.",
+      "por_que_importa": "Controlar el movimiento puede mejorar técnica y percepción del ejercicio.",
+      "que_hacer": "No exageres tempos lentísimos salvo objetivo concreto.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "fase_excéntrica",
+      "termino": "Fase excéntrica",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Parte en la que el músculo se alarga bajo carga.",
+      "por_que_importa": "Es importante en control y estímulo muscular.",
+      "que_hacer": "Controla la bajada en vez de dejar caer la carga.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "fase_concéntrica",
+      "termino": "Fase concéntrica",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Parte en la que el músculo se acorta produciendo fuerza.",
+      "por_que_importa": "Es la fase de levantamiento o empuje principal.",
+      "que_hacer": "Intenta mover con intención sin perder técnica.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "isométrico",
+      "termino": "Isométrico",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Contracción sin movimiento visible de la articulación.",
+      "por_que_importa": "Puede ser útil para estabilidad, control o ciertos procesos de rehabilitación.",
+      "que_hacer": "Úsalo como complemento, no como sustituto automático de todo el entrenamiento.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "rango_de_movimiento",
+      "termino": "Rango de movimiento",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Recorrido articular utilizado en una repetición.",
+      "por_que_importa": "Influye en técnica, estímulo y tolerancia.",
+      "que_hacer": "Usa el mayor rango que puedas controlar y tolerar según el ejercicio.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "técnica",
+      "termino": "Técnica",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Forma de ejecutar un movimiento de manera consistente y controlada.",
+      "por_que_importa": "Una técnica adecuada facilita progresar y gestionar riesgo.",
+      "que_hacer": "Prioriza posiciones estables y repeticiones repetibles.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "1rm",
+      "termino": "1RM",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Máxima carga que puedes levantar una vez en un ejercicio.",
+      "por_que_importa": "Sirve para estimar fuerza máxima.",
+      "que_hacer": "No necesitas probarlo frecuentemente; puedes estimarlo con series submáximas.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "hipertrofia",
+      "termino": "Hipertrofia",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Aumento del tamaño del músculo.",
+      "por_que_importa": "Es uno de los objetivos habituales del entrenamiento de fuerza.",
+      "que_hacer": "Combina volumen suficiente, progresión, proteína, energía y descanso.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "fuerza_máxima",
+      "termino": "Fuerza máxima",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Capacidad de producir mucha fuerza en una acción.",
+      "por_que_importa": "Mejora con práctica específica y cargas relativamente altas.",
+      "que_hacer": "Prioriza ejercicios compuestos, técnica y descansos largos.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "potencia",
+      "termino": "Potencia",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Capacidad de producir fuerza rápidamente.",
+      "por_que_importa": "Importa en saltos, sprints y muchos deportes.",
+      "que_hacer": "Entrena movimientos explosivos con poca fatiga y buena técnica.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "deload",
+      "termino": "Deload",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Periodo temporal de reducción de carga o volumen.",
+      "por_que_importa": "Puede ayudar a manejar fatiga acumulada.",
+      "que_hacer": "Reduce trabajo durante unos días si el rendimiento y recuperación empeoran.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "doms___agujetas",
+      "termino": "DOMS / agujetas",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Dolor muscular de aparición retardada después de un estímulo poco habitual.",
+      "por_que_importa": "No es una medida fiable de calidad del entrenamiento.",
+      "que_hacer": "Muévete suave, duerme y vuelve gradualmente; no persigas agujetas.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "entrenamiento_al_fallo",
+      "termino": "Entrenamiento al fallo",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Series llevadas hasta no poder completar otra repetición.",
+      "por_que_importa": "Puede ser útil en algunos contextos, pero eleva fatiga.",
+      "que_hacer": "Úsalo con criterio y preferentemente en ejercicios estables.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "superserie",
+      "termino": "Superserie",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Dos ejercicios realizados seguidos con poco descanso.",
+      "por_que_importa": "Ahorra tiempo y aumenta densidad.",
+      "que_hacer": "Combina músculos distintos si quieres preservar rendimiento.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "drop_set",
+      "termino": "Drop set",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Reducir carga inmediatamente tras una serie y continuar.",
+      "por_que_importa": "Aumenta fatiga local en poco tiempo.",
+      "que_hacer": "Úsalo como técnica puntual, no como base de toda la rutina.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "rest-pause",
+      "termino": "Rest-pause",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Serie con pausas muy cortas para añadir repeticiones extra.",
+      "por_que_importa": "Permite acumular repeticiones exigentes.",
+      "que_hacer": "Úsalo en movimientos seguros y con experiencia.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "amrap",
+      "termino": "AMRAP",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Hacer tantas repeticiones o rondas como sea posible dentro de una regla.",
+      "por_que_importa": "Puede ser útil para medir capacidad, pero incentiva apretar mucho.",
+      "que_hacer": "Define límites técnicos y no conviertas cada sesión en una prueba.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "emom",
+      "termino": "EMOM",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Trabajo que comienza al inicio de cada minuto.",
+      "por_que_importa": "Organiza esfuerzo y descanso de forma simple.",
+      "que_hacer": "Elige una carga que permita cumplir todos los minutos con control.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "circuito",
+      "termino": "Circuito",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Secuencia de varios ejercicios realizados con descansos breves.",
+      "por_que_importa": "Mejora eficiencia y puede elevar demanda cardiovascular.",
+      "que_hacer": "No sacrifiques técnica solo para ir más rápido.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "unilateral",
+      "termino": "Unilateral",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Ejercicio realizado principalmente con un lado del cuerpo.",
+      "por_que_importa": "Puede ayudar a trabajar estabilidad y diferencias entre lados.",
+      "que_hacer": "Empieza por el lado más débil y evita añadir volumen extra sin necesidad.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "bilateral",
+      "termino": "Bilateral",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Ejercicio realizado con ambos lados a la vez.",
+      "por_que_importa": "Permite normalmente mover más carga total.",
+      "que_hacer": "Combínalo con unilateral si tu programa lo necesita.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "cadena_posterior",
+      "termino": "Cadena posterior",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Conjunto funcional de glúteos, isquios, erectores y musculatura posterior.",
+      "por_que_importa": "Es clave en extensión de cadera, carrera y levantamientos.",
+      "que_hacer": "Incluye bisagras de cadera, curls, puentes y variantes adecuadas.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "core",
+      "termino": "Core",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Músculos del tronco que ayudan a transferir y controlar fuerzas.",
+      "por_que_importa": "No es solo 'abdominales visibles'.",
+      "que_hacer": "Entrena anti-extensión, anti-rotación, flexión y estabilidad según objetivo.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "bracing",
+      "termino": "Bracing",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Crear tensión en el tronco para estabilizarlo durante un esfuerzo.",
+      "por_que_importa": "Mejora control en ejercicios pesados.",
+      "que_hacer": "Aprende a respirar y generar tensión sin bloquearte innecesariamente.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "valgo_de_rodilla",
+      "termino": "Valgo de rodilla",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Movimiento de la rodilla hacia dentro.",
+      "por_que_importa": "Puede aparecer de forma normal o problemática según carga, control y síntomas.",
+      "que_hacer": "No lo diagnostiques solo por verlo; valora dolor, control y contexto.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "agarre_prono",
+      "termino": "Agarre prono",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Palmas orientadas hacia abajo o lejos del cuerpo.",
+      "por_que_importa": "Cambia músculos y comodidad en tirones.",
+      "que_hacer": "Elige el agarre que permita control sin dolor.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "agarre_supino",
+      "termino": "Agarre supino",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Palmas orientadas hacia ti o hacia arriba.",
+      "por_que_importa": "Puede cambiar participación de bíceps y comodidad.",
+      "que_hacer": "No fuerces muñeca o codo si molesta.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "agarre_neutro",
+      "termino": "Agarre neutro",
+      "categoria": "Fuerza y gimnasio",
+      "definicion": "Palmas enfrentadas.",
+      "por_que_importa": "Suele resultar cómodo para hombro y muñeca en muchos movimientos.",
+      "que_hacer": "Úsalo si encaja con tu anatomía y material.",
+      "alerta": "",
+      "tags": [
+        "fuerza",
+        "gimnasio"
+      ],
+      "fuente_orientativa": "ACSM"
+    },
+    {
+      "id": "z1",
+      "termino": "Z1",
+      "categoria": "Running e híbrido",
+      "definicion": "Zona de intensidad muy suave.",
+      "por_que_importa": "Sirve para recuperación y calentamiento.",
+      "que_hacer": "Debe sentirse fácil; puedes hablar con normalidad.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "z2",
+      "termino": "Z2",
+      "categoria": "Running e híbrido",
+      "definicion": "Intensidad aeróbica fácil y sostenible.",
+      "por_que_importa": "Permite acumular volumen con fatiga relativamente baja.",
+      "que_hacer": "Usa conversación y sensación además del pulsómetro.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "z3",
+      "termino": "Z3",
+      "categoria": "Running e híbrido",
+      "definicion": "Intensidad moderada, más exigente que un rodaje fácil.",
+      "por_que_importa": "Puede servir para trabajo aeróbico sostenido.",
+      "que_hacer": "No conviertas todos tus rodajes en Z3.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "z4___umbral",
+      "termino": "Z4 / umbral",
+      "categoria": "Running e híbrido",
+      "definicion": "Intensidad cercana al máximo sostenible durante un periodo prolongado.",
+      "por_que_importa": "Ayuda a mejorar rendimiento a ritmos altos.",
+      "que_hacer": "Trabájala en bloques controlados, no a diario.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "z5",
+      "termino": "Z5",
+      "categoria": "Running e híbrido",
+      "definicion": "Intensidad muy alta y de corta duración.",
+      "por_que_importa": "Desarrolla capacidad de esfuerzos intensos.",
+      "que_hacer": "Necesita recuperación y no debe dominar la semana.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "rodaje_fácil",
+      "termino": "Rodaje fácil",
+      "categoria": "Running e híbrido",
+      "definicion": "Carrera cómoda sin objetivo de velocidad alto.",
+      "por_que_importa": "Es la base de muchos planes de running.",
+      "que_hacer": "Mantén una respiración controlada y termina con margen.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "long_run",
+      "termino": "Long run",
+      "categoria": "Running e híbrido",
+      "definicion": "Tirada más larga de la semana.",
+      "por_que_importa": "Desarrolla resistencia y tolerancia al tiempo en movimiento.",
+      "que_hacer": "Hazla mayormente fácil y progresa gradualmente.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "series",
+      "termino": "Series",
+      "categoria": "Running e híbrido",
+      "definicion": "Repeticiones rápidas separadas por recuperación.",
+      "por_que_importa": "Permiten acumular trabajo a ritmos altos.",
+      "que_hacer": "Calienta bien y corta si la técnica se degrada.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "intervalos",
+      "termino": "Intervalos",
+      "categoria": "Running e híbrido",
+      "definicion": "Alternancia planificada entre trabajo y recuperación.",
+      "por_que_importa": "Puede entrenar distintas intensidades.",
+      "que_hacer": "Define duración, ritmo y recuperación antes de empezar.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "tempo_run",
+      "termino": "Tempo run",
+      "categoria": "Running e híbrido",
+      "definicion": "Bloque sostenido a ritmo exigente pero controlable.",
+      "por_que_importa": "Entrena tolerancia a esfuerzos prolongados.",
+      "que_hacer": "No lo confundas con correr al máximo.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "umbral_de_lactato",
+      "termino": "Umbral de lactato",
+      "categoria": "Running e híbrido",
+      "definicion": "Intensidad alrededor de la cual aumenta de forma marcada la acumulación de lactato.",
+      "por_que_importa": "Es útil para organizar entrenamientos de resistencia.",
+      "que_hacer": "No necesitas medir lactato para entrenar bien; usa ritmos y sensaciones.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "vo2máx",
+      "termino": "VO2máx",
+      "categoria": "Running e híbrido",
+      "definicion": "Medida de la capacidad máxima de utilizar oxígeno durante ejercicio.",
+      "por_que_importa": "Relaciona con rendimiento aeróbico, pero no explica todo.",
+      "que_hacer": "Mejora con entrenamiento; no te obsesiones con una estimación del reloj.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "cadencia_de_carrera",
+      "termino": "Cadencia de carrera",
+      "categoria": "Running e híbrido",
+      "definicion": "Número de pasos por minuto.",
+      "por_que_importa": "Es una característica individual influida por ritmo y técnica.",
+      "que_hacer": "No persigas un número universal.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "longitud_de_zancada",
+      "termino": "Longitud de zancada",
+      "categoria": "Running e híbrido",
+      "definicion": "Distancia recorrida en cada paso.",
+      "por_que_importa": "Cambia con ritmo, técnica y anatomía.",
+      "que_hacer": "Evita forzar zancadas largas artificialmente.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "economía_de_carrera",
+      "termino": "Economía de carrera",
+      "categoria": "Running e híbrido",
+      "definicion": "Energía necesaria para mantener un ritmo.",
+      "por_que_importa": "Dos corredores con VO2 similar pueden rendir distinto.",
+      "que_hacer": "Mejora con experiencia, fuerza, técnica y volumen adecuado.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "negative_split",
+      "termino": "Negative split",
+      "categoria": "Running e híbrido",
+      "definicion": "Segunda mitad de una carrera más rápida que la primera.",
+      "por_que_importa": "Puede ayudar a controlar el ritmo.",
+      "que_hacer": "Empieza con prudencia y acelera si tienes margen.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "fartlek",
+      "termino": "Fartlek",
+      "categoria": "Running e híbrido",
+      "definicion": "Cambios de ritmo menos rígidos que las series clásicas.",
+      "por_que_importa": "Combina juego, intensidad y adaptación al terreno.",
+      "que_hacer": "Usa referencias de tiempo o puntos del recorrido.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "strides___progresivos",
+      "termino": "Strides / progresivos",
+      "categoria": "Running e híbrido",
+      "definicion": "Aceleraciones cortas y controladas.",
+      "por_que_importa": "Practican velocidad sin gran fatiga.",
+      "que_hacer": "Hazlas con técnica relajada y recuperación suficiente.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "taper",
+      "termino": "Taper",
+      "categoria": "Running e híbrido",
+      "definicion": "Reducción de carga antes de competir.",
+      "por_que_importa": "Busca llegar fresco sin perder adaptación.",
+      "que_hacer": "Reduce volumen más que intensidad.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "pacing",
+      "termino": "Pacing",
+      "categoria": "Running e híbrido",
+      "definicion": "Gestión del ritmo durante una sesión o competición.",
+      "por_que_importa": "Salir demasiado rápido puede arruinar el final.",
+      "que_hacer": "Define un rango objetivo y ajusta por terreno y clima.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "dnf",
+      "termino": "DNF",
+      "categoria": "Running e híbrido",
+      "definicion": "Did Not Finish: no terminar una prueba.",
+      "por_que_importa": "No siempre significa fracaso; puede ser una decisión sensata.",
+      "que_hacer": "Analiza qué ocurrió sin convertirlo en identidad.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "skierg",
+      "termino": "SkiErg",
+      "categoria": "Running e híbrido",
+      "definicion": "Ergómetro que simula un gesto de esquí de fondo.",
+      "por_que_importa": "Se usa en entrenamiento híbrido y HYROX.",
+      "que_hacer": "Mantén tronco firme y aprende a dosificar.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "rowerg___remo",
+      "termino": "RowErg / remo",
+      "categoria": "Running e híbrido",
+      "definicion": "Ergómetro de remo.",
+      "por_que_importa": "Entrena capacidad cardiovascular y coordinación.",
+      "que_hacer": "No tires solo de brazos; coordina piernas, tronco y brazos.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "sled_push",
+      "termino": "Sled push",
+      "categoria": "Running e híbrido",
+      "definicion": "Empuje de trineo cargado.",
+      "por_que_importa": "Exige piernas, tronco y tolerancia local.",
+      "que_hacer": "La fricción cambia mucho entre superficies: regula por esfuerzo.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "sled_pull",
+      "termino": "Sled pull",
+      "categoria": "Running e híbrido",
+      "definicion": "Arrastre o tracción de trineo.",
+      "por_que_importa": "Exige espalda, brazos, piernas y capacidad de mantener tensión.",
+      "que_hacer": "Usa pasos controlados y evita tirones bruscos.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "farmer_carry",
+      "termino": "Farmer carry",
+      "categoria": "Running e híbrido",
+      "definicion": "Caminar transportando cargas a ambos lados.",
+      "por_que_importa": "Trabaja agarre, tronco y tolerancia al transporte de carga.",
+      "que_hacer": "Mantén postura estable y pasos controlados.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "wall_ball",
+      "termino": "Wall ball",
+      "categoria": "Running e híbrido",
+      "definicion": "Sentadilla con lanzamiento de balón a un objetivo.",
+      "por_que_importa": "Combina piernas, coordinación y resistencia.",
+      "que_hacer": "Prioriza ritmo y recepción estable.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "burpee_broad_jump",
+      "termino": "Burpee broad jump",
+      "categoria": "Running e híbrido",
+      "definicion": "Burpee seguido de salto horizontal.",
+      "por_que_importa": "Es muy demandante cardiovascularmente.",
+      "que_hacer": "Regula longitud de salto y evita perder control al fatigarte.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "running_comprometido",
+      "termino": "Running comprometido",
+      "categoria": "Running e híbrido",
+      "definicion": "Correr después de una estación exigente.",
+      "por_que_importa": "Es una habilidad específica del entrenamiento híbrido.",
+      "que_hacer": "Entrénalo progresivamente, no empezando con simulaciones completas.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "brick_session",
+      "termino": "Brick session",
+      "categoria": "Running e híbrido",
+      "definicion": "Sesión que enlaza dos disciplinas o estímulos.",
+      "por_que_importa": "Entrena transiciones y fatiga específica.",
+      "que_hacer": "Empieza con combinaciones cortas.",
+      "alerta": "",
+      "tags": [
+        "running",
+        "hyrox"
+      ],
+      "fuente_orientativa": "World Athletics / IOC / práctica de entrenamiento"
+    },
+    {
+      "id": "caloría",
+      "termino": "Caloría",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Unidad de energía utilizada en nutrición.",
+      "por_que_importa": "El balance energético influye en cambios de peso.",
+      "que_hacer": "Mira tendencias y porciones, no conviertas cada caloría en obsesión.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "déficit_calórico",
+      "termino": "Déficit calórico",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Consumir menos energía de la que gastas durante un periodo.",
+      "por_que_importa": "Es necesario para perder grasa corporal.",
+      "que_hacer": "Hazlo moderado para proteger rendimiento, hambre y adherencia.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "superávit_calórico",
+      "termino": "Superávit calórico",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Consumir más energía de la que gastas.",
+      "por_que_importa": "Puede facilitar ganancia de masa cuando se combina con fuerza.",
+      "que_hacer": "No necesitas un superávit enorme.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "mantenimiento",
+      "termino": "Mantenimiento",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Ingesta aproximada que mantiene el peso estable a medio plazo.",
+      "por_que_importa": "Sirve como referencia para ajustar objetivos.",
+      "que_hacer": "Estímalo y corrige según tendencia real.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "proteína",
+      "termino": "Proteína",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Macronutriente esencial para tejidos y funciones corporales.",
+      "por_que_importa": "Es importante para mantenimiento y ganancia muscular.",
+      "que_hacer": "Distribuye fuentes normales de proteína a lo largo del día.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "carbohidratos",
+      "termino": "Carbohidratos",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Principal fuente dietética de glucosa y combustible útil para ejercicio.",
+      "por_que_importa": "Pueden apoyar entrenamiento y recuperación.",
+      "que_hacer": "Ajusta cantidad a actividad y preferencias.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "grasas",
+      "termino": "Grasas",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Macronutriente importante para energía, membranas y hormonas.",
+      "por_que_importa": "No deben eliminarse por completo.",
+      "que_hacer": "Prioriza fuentes variadas y controla cantidades por su densidad energética.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "fibra",
+      "termino": "Fibra",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Componentes vegetales no digeridos completamente.",
+      "por_que_importa": "Favorece salud digestiva y saciedad.",
+      "que_hacer": "Aumenta gradualmente y acompaña con líquidos.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "hidratación",
+      "termino": "Hidratación",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Estado de equilibrio de agua corporal.",
+      "por_que_importa": "La deshidratación puede afectar bienestar y rendimiento.",
+      "que_hacer": "Bebe con regularidad y ajusta a calor, sudor y ejercicio.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "electrolitos",
+      "termino": "Electrolitos",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Minerales con carga eléctrica como sodio y potasio.",
+      "por_que_importa": "Participan en función nerviosa y muscular.",
+      "que_hacer": "En esfuerzos largos o mucho calor pueden necesitar más atención.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "glucógeno",
+      "termino": "Glucógeno",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Forma de almacenamiento de carbohidratos en músculo e hígado.",
+      "por_que_importa": "Es combustible importante en ejercicio intenso.",
+      "que_hacer": "Carbohidratos y descanso ayudan a reponerlo.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "batch_cooking",
+      "termino": "Batch cooking",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Preparar varias raciones o componentes de comida de una vez.",
+      "por_que_importa": "Reduce fricción y decisiones durante la semana.",
+      "que_hacer": "Cocina bases versátiles y conserva de forma segura.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "almidón_resistente",
+      "termino": "Almidón resistente",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Fracción de almidón que resiste parte de la digestión en intestino delgado.",
+      "por_que_importa": "Puede aumentar al cocinar y enfriar ciertos alimentos.",
+      "que_hacer": "No lo uses como truco mágico de calorías; es un detalle dentro de la dieta.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "densidad_energética",
+      "termino": "Densidad energética",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Calorías por cantidad o peso de alimento.",
+      "por_que_importa": "Ayuda a entender por qué algunos alimentos llenan más por menos energía.",
+      "que_hacer": "Combina verduras, proteína y alimentos saciantes según objetivo.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "densidad_nutricional",
+      "termino": "Densidad nutricional",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Cantidad de nutrientes útiles en relación con energía o porción.",
+      "por_que_importa": "Ayuda a priorizar alimentos nutritivos sin prohibiciones absolutas.",
+      "que_hacer": "Busca variedad en vez de perseguir un alimento perfecto.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "saciedad",
+      "termino": "Saciedad",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Sensación de plenitud tras comer.",
+      "por_que_importa": "Afecta adherencia y hambre.",
+      "que_hacer": "Proteína, fibra, volumen y regularidad pueden ayudar.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "hambre",
+      "termino": "Hambre",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Señal biológica y psicológica que impulsa a comer.",
+      "por_que_importa": "No siempre depende solo de calorías.",
+      "que_hacer": "Observa sueño, estrés, horarios y composición de comidas.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "proteína_completa",
+      "termino": "Proteína completa",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Proteína que aporta los aminoácidos esenciales en proporciones adecuadas.",
+      "por_que_importa": "Es útil, pero no significa que otras proteínas sean inútiles.",
+      "que_hacer": "Una dieta variada puede complementar aminoácidos.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "creatina",
+      "termino": "Creatina",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Compuesto presente en el cuerpo y alimentos; también existe como suplemento.",
+      "por_que_importa": "La creatina monohidrato es uno de los suplementos más estudiados para fuerza.",
+      "que_hacer": "No es obligatoria; primero cuida entrenamiento y dieta.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "cafeína",
+      "termino": "Cafeína",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Estimulante presente en café, té y otros productos.",
+      "por_que_importa": "Puede aumentar alerta y rendimiento en algunas personas.",
+      "que_hacer": "Evita que perjudique tu sueño y controla tolerancia.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "alcohol",
+      "termino": "Alcohol",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Sustancia psicoactiva presente en bebidas alcohólicas.",
+      "por_que_importa": "Puede afectar juicio, sueño, recuperación y salud; el riesgo aumenta con la cantidad.",
+      "que_hacer": "Cuanto menos, menor riesgo. Evita usarlo como herramienta de recuperación o sueño.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "comida_libre",
+      "termino": "Comida libre",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Comida elegida con menos restricciones dentro de una dieta.",
+      "por_que_importa": "Puede hacer una alimentación más flexible.",
+      "que_hacer": "No la conviertas en atracón ni en premio moral.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "80_20",
+      "termino": "80/20",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Regla informal para priorizar alimentos nutritivos sin buscar perfección.",
+      "por_que_importa": "Puede ayudar a flexibilidad, aunque no es una ley científica.",
+      "que_hacer": "Usa la idea, no el porcentaje como obsesión.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "meal_prep",
+      "termino": "Meal prep",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Organización previa de comidas o ingredientes.",
+      "por_que_importa": "Reduce decisiones y gasto impulsivo.",
+      "que_hacer": "Prepara lo que realmente vas a comer.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "sueño",
+      "termino": "Sueño",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Proceso biológico esencial de recuperación física y mental.",
+      "por_que_importa": "Influye en rendimiento, estado de ánimo, atención y recuperación.",
+      "que_hacer": "Mantén horarios regulares y protege suficientes horas.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "higiene_del_sueño",
+      "termino": "Higiene del sueño",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Conjunto de hábitos y condiciones que favorecen dormir bien.",
+      "por_que_importa": "La calidad del sueño afecta entrenamiento y bienestar.",
+      "que_hacer": "Horarios regulares, entorno oscuro/fresco y menos alcohol ayudan.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "recuperación",
+      "termino": "Recuperación",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Proceso de restaurar capacidad tras entrenamiento y estrés.",
+      "por_que_importa": "Sin recuperación suficiente, el estímulo se acumula como fatiga.",
+      "que_hacer": "Combina sueño, comida, hidratación y gestión de carga.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "recuperación_activa",
+      "termino": "Recuperación activa",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Actividad suave realizada para favorecer movimiento sin añadir mucha fatiga.",
+      "por_que_importa": "Puede ayudar a sentir menos rigidez.",
+      "que_hacer": "Paseo, bici suave o movilidad son opciones simples.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "descanso_total",
+      "termino": "Descanso total",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Día sin entrenamiento estructurado.",
+      "por_que_importa": "También forma parte del plan.",
+      "que_hacer": "No necesitas ganar el derecho a descansar.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "siesta",
+      "termino": "Siesta",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Periodo breve de sueño diurno.",
+      "por_que_importa": "Puede ayudar a alerta y recuperación cuando está bien situada.",
+      "que_hacer": "Evita que sustituya crónicamente una noche insuficiente.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "frío_postentreno",
+      "termino": "Frío postentreno",
+      "categoria": "Nutrición y recuperación",
+      "definicion": "Uso de agua fría o hielo tras ejercicio.",
+      "por_que_importa": "Puede reducir sensación de dolor, pero no siempre es ideal si priorizas hipertrofia.",
+      "que_hacer": "Úsalo con objetivo concreto, no por moda.",
+      "alerta": "",
+      "tags": [
+        "nutricion",
+        "recuperacion"
+      ],
+      "fuente_orientativa": "WHO / CDC / ACSM"
+    },
+    {
+      "id": "estado_de_ánimo",
+      "termino": "Estado de ánimo",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Tono emocional relativamente sostenido durante horas o días.",
+      "por_que_importa": "Puede cambiar motivación, percepción de esfuerzo, sueño y decisiones.",
+      "que_hacer": "Regístralo sin convertirlo en una orden: adapta si hace falta, pero no abandones automáticamente.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "humor",
+      "termino": "Humor",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Forma coloquial de referirse al estado emocional del momento.",
+      "por_que_importa": "Un mal humor puede alterar percepción de esfuerzo e interacción social.",
+      "que_hacer": "Distingue emoción de decisión y busca causas básicas: sueño, hambre, estrés, conflictos.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "motivación",
+      "termino": "Motivación",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Impulso que facilita iniciar o mantener una conducta.",
+      "por_que_importa": "Fluctúa y no es fiable como único sistema.",
+      "que_hacer": "Apóyate en horarios, entorno y hábitos.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "disciplina",
+      "termino": "Disciplina",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Capacidad de actuar de acuerdo con un plan incluso sin ganas.",
+      "por_que_importa": "Sostiene conductas cuando la motivación baja.",
+      "que_hacer": "Debe convivir con flexibilidad y recuperación.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "adherencia",
+      "termino": "Adherencia",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Grado en que realmente sigues un plan.",
+      "por_que_importa": "Un plan mediocre cumplido suele superar a uno perfecto abandonado.",
+      "que_hacer": "Reduce complejidad y ajusta frecuencia a tu vida.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "estrés",
+      "termino": "Estrés",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Respuesta física y psicológica a demandas o amenazas.",
+      "por_que_importa": "Puede cambiar sueño, apetito, energía y recuperación.",
+      "que_hacer": "Identifica fuentes, reduce carga cuando haga falta y mantén rutinas básicas.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "ansiedad",
+      "termino": "Ansiedad",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Estado de preocupación, tensión o activación que puede ser normal o convertirse en problema.",
+      "por_que_importa": "Puede afectar concentración, sueño y percepción corporal.",
+      "que_hacer": "Respiración, rutina y apoyo pueden ayudar; busca ayuda profesional si interfiere de forma importante.",
+      "alerta": "Si causa sufrimiento intenso, deterioro importante de la vida diaria o riesgo para tu seguridad, busca ayuda profesional.",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "tristeza",
+      "termino": "Tristeza",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Emoción humana normal asociada a pérdida, frustración o bajo estado de ánimo.",
+      "por_que_importa": "Puede reducir energía y ganas de entrenar.",
+      "que_hacer": "Ajusta objetivos y mantén contacto social; si es intensa o persistente, busca valoración.",
+      "alerta": "Si causa sufrimiento intenso, deterioro importante de la vida diaria o riesgo para tu seguridad, busca ayuda profesional.",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "irritabilidad",
+      "termino": "Irritabilidad",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Tendencia a reaccionar con mayor molestia o enfado.",
+      "por_que_importa": "Puede aparecer con falta de sueño, estrés o fatiga.",
+      "que_hacer": "No la normalices como 'ser duro'; revisa recuperación y contexto.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "apatía",
+      "termino": "Apatía",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Disminución marcada del interés o iniciativa.",
+      "por_que_importa": "Puede afectar adherencia y vida diaria.",
+      "que_hacer": "Si persiste o se acompaña de otros síntomas, merece valoración profesional.",
+      "alerta": "Si causa sufrimiento intenso, deterioro importante de la vida diaria o riesgo para tu seguridad, busca ayuda profesional.",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "confianza",
+      "termino": "Confianza",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Creencia práctica en tu capacidad para afrontar una tarea.",
+      "por_que_importa": "Influye en ejecución y toma de decisiones.",
+      "que_hacer": "Construye evidencia mediante objetivos progresivos y práctica.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "autoeficacia",
+      "termino": "Autoeficacia",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Percepción de que puedes realizar una conducta concreta.",
+      "por_que_importa": "Predice en parte la persistencia.",
+      "que_hacer": "Empieza con retos alcanzables y registra avances.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "autoconcepto",
+      "termino": "Autoconcepto",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Conjunto de ideas sobre quién eres.",
+      "por_que_importa": "Puede influir en hábitos: 'soy alguien que entrena' facilita consistencia.",
+      "que_hacer": "Evita convertir un fallo puntual en identidad.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "comparación_social",
+      "termino": "Comparación social",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Evaluarte en relación con otras personas.",
+      "por_que_importa": "Puede motivar o deteriorar autoestima según contexto.",
+      "que_hacer": "Compárate principalmente con tu proceso.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "perfeccionismo",
+      "termino": "Perfeccionismo",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Exigencia de estándares muy altos acompañada a veces de miedo al error.",
+      "por_que_importa": "Puede impulsar rendimiento o provocar rigidez, ansiedad y abandono.",
+      "que_hacer": "Sustituye perfecto por suficientemente bueno y sostenible.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "burnout",
+      "termino": "Burnout",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Estado de agotamiento físico/emocional y pérdida de motivación asociado a estrés prolongado.",
+      "por_que_importa": "Puede aparecer en deporte, estudio o trabajo.",
+      "que_hacer": "Reduce carga y busca apoyo si la desconexión persiste.",
+      "alerta": "Si causa sufrimiento intenso, deterioro importante de la vida diaria o riesgo para tu seguridad, busca ayuda profesional.",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "fatiga_mental",
+      "termino": "Fatiga mental",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Sensación de agotamiento cognitivo tras concentración o estrés.",
+      "por_que_importa": "Puede aumentar percepción de esfuerzo y reducir paciencia.",
+      "que_hacer": "Simplifica la sesión o cambia intensidad si llegas saturado.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "foco",
+      "termino": "Foco",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Capacidad de dirigir atención a una tarea.",
+      "por_que_importa": "Mejora ejecución técnica y aprendizaje.",
+      "que_hacer": "Reduce distracciones y define una intención por sesión.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "flow",
+      "termino": "Flow",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Estado de inmersión profunda en una actividad desafiante pero manejable.",
+      "por_que_importa": "Puede mejorar experiencia y rendimiento.",
+      "que_hacer": "Crea tareas claras y dificultad ajustada.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "mindfulness",
+      "termino": "Mindfulness",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Atención deliberada al presente sin reaccionar automáticamente.",
+      "por_que_importa": "Puede ayudar a regulación emocional en algunas personas.",
+      "que_hacer": "Úsalo como herramienta, no como obligación.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "autodiálogo",
+      "termino": "Autodiálogo",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Mensajes que te dices antes o durante una tarea.",
+      "por_que_importa": "Puede influir en confianza y percepción de esfuerzo.",
+      "que_hacer": "Usa frases concretas y funcionales, no grandilocuencia.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "visualización",
+      "termino": "Visualización",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Ensayo mental de una acción o situación.",
+      "por_que_importa": "Puede complementar práctica técnica y preparación.",
+      "que_hacer": "Imagina ejecución realista, no solo victoria.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "resiliencia",
+      "termino": "Resiliencia",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Capacidad de adaptarte y continuar tras dificultades.",
+      "por_que_importa": "No significa aguantar todo sin pedir ayuda.",
+      "que_hacer": "Recupera, aprende y ajusta.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "tolerancia_a_la_frustración",
+      "termino": "Tolerancia a la frustración",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Capacidad de soportar resultados que no cumplen expectativas.",
+      "por_que_importa": "Es esencial en procesos largos.",
+      "que_hacer": "Analiza el fallo sin dramatizarlo.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "soledad",
+      "termino": "Soledad",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Percepción dolorosa de falta de conexión social.",
+      "por_que_importa": "Se relaciona con salud mental y física.",
+      "que_hacer": "Busca contacto de calidad y actividades con comunidad.",
+      "alerta": "Si causa sufrimiento intenso, deterioro importante de la vida diaria o riesgo para tu seguridad, busca ayuda profesional.",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "conexión_social",
+      "termino": "Conexión social",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Calidad y disponibilidad de relaciones significativas.",
+      "por_que_importa": "Las relaciones de apoyo se asocian con mejor salud y bienestar.",
+      "que_hacer": "Invierte tiempo en familia, amigos y comunidad.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "identidad_deportiva",
+      "termino": "Identidad deportiva",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Grado en que el deporte forma parte de cómo te defines.",
+      "por_que_importa": "Puede dar propósito, pero ser problemática si es tu única identidad.",
+      "que_hacer": "Conserva otras relaciones e intereses.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "obsesión_por_el_entrenamiento",
+      "termino": "Obsesión por el entrenamiento",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Relación rígida con el ejercicio donde saltarse una sesión provoca angustia o culpa intensa.",
+      "por_que_importa": "Puede perjudicar salud y relaciones.",
+      "que_hacer": "Revisa si el entrenamiento controla tu vida en vez de mejorarla.",
+      "alerta": "Si causa sufrimiento intenso, deterioro importante de la vida diaria o riesgo para tu seguridad, busca ayuda profesional.",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "miedo_al_fracaso",
+      "termino": "Miedo al fracaso",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Preocupación intensa por equivocarse o rendir mal.",
+      "por_que_importa": "Puede llevar a evitar retos o entrenar de forma compulsiva.",
+      "que_hacer": "Define éxito como ejecutar el proceso.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "mente_sana,_cuerpo_sano",
+      "termino": "Mente sana, cuerpo sano",
+      "categoria": "Mente, humor y rendimiento",
+      "definicion": "Idea de que bienestar mental y físico se apoyan mutuamente.",
+      "por_que_importa": "El ejercicio puede beneficiar salud mental y la salud mental influye en adherencia, sueño y rendimiento.",
+      "que_hacer": "Cuida cuerpo, relaciones, descanso y mente como partes del mismo sistema.",
+      "alerta": "",
+      "tags": [
+        "mente",
+        "humor"
+      ],
+      "fuente_orientativa": "WHO / CDC / IOC Athlete Mental Health"
+    },
+    {
+      "id": "dolor_muscular_postentreno",
+      "termino": "Dolor muscular postentreno",
+      "categoria": "Molestias y señales",
+      "definicion": "Molestia muscular que aparece horas después de una sesión.",
+      "por_que_importa": "Suele ser común tras estímulos nuevos.",
+      "que_hacer": "Reduce intensidad si limita movimiento; vuelve progresivamente.",
+      "alerta": "Dolor muy intenso, hinchazón marcada u orina oscura requieren atención médica.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "tirón_muscular",
+      "termino": "Tirón muscular",
+      "categoria": "Molestias y señales",
+      "definicion": "Sensación brusca de dolor o tensión durante un gesto.",
+      "por_que_importa": "Puede representar desde una sobrecarga hasta una lesión muscular.",
+      "que_hacer": "Detén el ejercicio intenso y valora evolución.",
+      "alerta": "Incapacidad para apoyar, hematoma grande o pérdida importante de fuerza merece valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "calambre",
+      "termino": "Calambre",
+      "categoria": "Molestias y señales",
+      "definicion": "Contracción muscular involuntaria y dolorosa.",
+      "por_que_importa": "Puede aparecer con fatiga, calor u otros factores.",
+      "que_hacer": "Para, estira suavemente y recupera.",
+      "alerta": "Calambres persistentes, generalizados o asociados a debilidad necesitan valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "pinchazo",
+      "termino": "Pinchazo",
+      "categoria": "Molestias y señales",
+      "definicion": "Descripción subjetiva de un dolor agudo y localizado.",
+      "por_que_importa": "No identifica por sí solo una lesión.",
+      "que_hacer": "Para el movimiento que lo provoca y observa.",
+      "alerta": "Si es intenso, súbito o impide usar la zona, consulta.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "rigidez",
+      "termino": "Rigidez",
+      "categoria": "Molestias y señales",
+      "definicion": "Sensación de movimiento limitado o musculatura tensa.",
+      "por_que_importa": "Puede aparecer tras inactividad o carga nueva.",
+      "que_hacer": "Movimiento suave y calentamiento progresivo suelen ayudar.",
+      "alerta": "Rigidez con fiebre, inflamación intensa o síntomas neurológicos requiere valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_articular",
+      "termino": "Dolor articular",
+      "categoria": "Molestias y señales",
+      "definicion": "Dolor percibido alrededor de una articulación.",
+      "por_que_importa": "Puede tener muchas causas.",
+      "que_hacer": "Reduce el gesto irritante y observa respuesta.",
+      "alerta": "Hinchazón marcada, bloqueo, deformidad o incapacidad para cargar peso requieren valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_de_rodilla",
+      "termino": "Dolor de rodilla",
+      "categoria": "Molestias y señales",
+      "definicion": "Síntoma, no diagnóstico.",
+      "por_que_importa": "Puede relacionarse con carga, técnica, tejido o actividades recientes.",
+      "que_hacer": "Ajusta volumen y ejercicios; busca valoración si persiste.",
+      "alerta": "Trauma fuerte, bloqueo, inestabilidad marcada o gran hinchazón son señales de consulta.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_de_hombro",
+      "termino": "Dolor de hombro",
+      "categoria": "Molestias y señales",
+      "definicion": "Molestia en hombro o alrededor del brazo superior.",
+      "por_que_importa": "Puede aparecer con press, lanzamientos o sobrecarga.",
+      "que_hacer": "Reduce movimientos dolorosos y usa variantes tolerables.",
+      "alerta": "Pérdida súbita de fuerza, deformidad o dolor tras caída merece valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_lumbar",
+      "termino": "Dolor lumbar",
+      "categoria": "Molestias y señales",
+      "definicion": "Dolor en la zona baja de la espalda.",
+      "por_que_importa": "Es frecuente y puede tener causas muy distintas.",
+      "que_hacer": "Mantén movimiento tolerable y evita reposo absoluto prolongado salvo indicación.",
+      "alerta": "Debilidad progresiva, pérdida de control de esfínteres, anestesia en silla de montar o fiebre requieren atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_cervical",
+      "termino": "Dolor cervical",
+      "categoria": "Molestias y señales",
+      "definicion": "Molestia en cuello y parte alta de espalda.",
+      "por_que_importa": "Puede relacionarse con postura, estrés o carga.",
+      "que_hacer": "Movilidad suave y ajustar actividades puede ayudar.",
+      "alerta": "Trauma importante, debilidad, alteración de sensibilidad o dolor intenso con fiebre necesita valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_de_tobillo",
+      "termino": "Dolor de tobillo",
+      "categoria": "Molestias y señales",
+      "definicion": "Molestia en la articulación del tobillo.",
+      "por_que_importa": "Puede aparecer tras carrera, salto o torcedura.",
+      "que_hacer": "Reduce impacto y observa capacidad de apoyo.",
+      "alerta": "Deformidad, incapacidad para caminar o hinchazón intensa tras trauma requieren valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_de_pie",
+      "termino": "Dolor de pie",
+      "categoria": "Molestias y señales",
+      "definicion": "Molestia en planta, talón, empeine o dedos.",
+      "por_que_importa": "Puede depender de calzado, carga o lesión.",
+      "que_hacer": "Reduce impacto y revisa cambios recientes.",
+      "alerta": "Dolor óseo localizado persistente o incapacidad para apoyar merece valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "periostitis_tibial",
+      "termino": "Periostitis tibial",
+      "categoria": "Molestias y señales",
+      "definicion": "Nombre común para dolor a lo largo de la tibia asociado a carga repetida.",
+      "por_que_importa": "Es frecuente en corredores al aumentar volumen.",
+      "que_hacer": "Reduce impacto y progresa más lentamente.",
+      "alerta": "Dolor muy focal o que aparece incluso en reposo requiere descartar lesión por estrés.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "fascitis_plantar",
+      "termino": "Fascitis plantar",
+      "categoria": "Molestias y señales",
+      "definicion": "Dolor típico en la zona plantar del talón, a menudo peor en primeros pasos.",
+      "por_que_importa": "Puede asociarse a carga y tolerancia del tejido.",
+      "que_hacer": "Gestiona carga y fortalece pie/pantorrilla.",
+      "alerta": "Dolor persistente o incapacitante merece valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "tendón",
+      "termino": "Tendón",
+      "categoria": "Molestias y señales",
+      "definicion": "Tejido que une músculo y hueso.",
+      "por_que_importa": "Adapta a carga pero suele hacerlo más lentamente que el músculo.",
+      "que_hacer": "Progresión gradual y fuerza son importantes.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "tendinopatía",
+      "termino": "Tendinopatía",
+      "categoria": "Molestias y señales",
+      "definicion": "Dolor y alteración de función de un tendón asociada habitualmente a carga.",
+      "por_que_importa": "No suele solucionarse solo con reposo total.",
+      "que_hacer": "Busca una progresión de carga tolerable y valoración si persiste.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "esguince",
+      "termino": "Esguince",
+      "categoria": "Molestias y señales",
+      "definicion": "Lesión de ligamentos por movimiento excesivo de una articulación.",
+      "por_que_importa": "La gravedad varía mucho.",
+      "que_hacer": "Protege la zona y recupera movilidad/carga progresivamente según tolerancia.",
+      "alerta": "Deformidad, dolor óseo intenso o incapacidad para apoyar requieren valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "contractura",
+      "termino": "Contractura",
+      "categoria": "Molestias y señales",
+      "definicion": "Término coloquial usado para una zona muscular tensa y dolorosa.",
+      "por_que_importa": "No es un diagnóstico específico.",
+      "que_hacer": "Movimiento suave, calor si resulta agradable y ajuste de carga.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "inflamación",
+      "termino": "Inflamación",
+      "categoria": "Molestias y señales",
+      "definicion": "Respuesta biológica a lesión, irritación o infección.",
+      "por_que_importa": "No toda inflamación es mala ni toda molestia es inflamatoria.",
+      "que_hacer": "No persigas eliminarla sin saber la causa.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "hinchazón",
+      "termino": "Hinchazón",
+      "categoria": "Molestias y señales",
+      "definicion": "Aumento visible de volumen de una zona.",
+      "por_que_importa": "Puede aparecer tras lesión o irritación.",
+      "que_hacer": "Observa evolución y limita carga si es necesario.",
+      "alerta": "Hinchazón súbita importante, especialmente en una pierna con dolor o falta de aire, requiere atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "mareo",
+      "termino": "Mareo",
+      "categoria": "Molestias y señales",
+      "definicion": "Sensación de inestabilidad, aturdimiento o giro.",
+      "por_que_importa": "Puede tener muchas causas, desde calor hasta problemas médicos.",
+      "que_hacer": "Detén el ejercicio, siéntate o túmbate y recupérate.",
+      "alerta": "Mareo con desmayo, dolor torácico, dificultad para hablar o debilidad requiere atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "desmayo",
+      "termino": "Desmayo",
+      "categoria": "Molestias y señales",
+      "definicion": "Pérdida breve de conciencia.",
+      "por_que_importa": "Durante ejercicio merece especial atención.",
+      "que_hacer": "No continúes entrenando y busca valoración.",
+      "alerta": "Desmayo durante esfuerzo, con dolor torácico o palpitaciones requiere atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "palpitaciones",
+      "termino": "Palpitaciones",
+      "categoria": "Molestias y señales",
+      "definicion": "Percepción notable de los latidos del corazón.",
+      "por_que_importa": "A veces son benignas, pero contexto importa.",
+      "que_hacer": "Para y observa si aparecen con esfuerzo.",
+      "alerta": "Palpitaciones con desmayo, dolor torácico o falta de aire intensa requieren atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_torácico",
+      "termino": "Dolor torácico",
+      "categoria": "Molestias y señales",
+      "definicion": "Dolor o presión en el pecho.",
+      "por_que_importa": "Puede tener causas musculares o graves.",
+      "que_hacer": "Detén el ejercicio.",
+      "alerta": "Dolor opresivo, con falta de aire, sudor frío, desmayo o irradiación requiere atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "falta_de_aire",
+      "termino": "Falta de aire",
+      "categoria": "Molestias y señales",
+      "definicion": "Sensación de no poder respirar suficientemente.",
+      "por_que_importa": "Es normal con esfuerzo intenso hasta cierto punto.",
+      "que_hacer": "Reduce intensidad y observa recuperación.",
+      "alerta": "Falta de aire intensa en reposo, súbita o con dolor torácico requiere atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "dolor_de_cabeza_durante_ejercicio",
+      "termino": "Dolor de cabeza durante ejercicio",
+      "categoria": "Molestias y señales",
+      "definicion": "Cefalea que aparece con esfuerzo.",
+      "por_que_importa": "Puede ser benigna o requerir valoración según presentación.",
+      "que_hacer": "Detén el esfuerzo si es nueva o intensa.",
+      "alerta": "Dolor súbito explosivo, neurológico o el peor de tu vida requiere atención urgente.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "náuseas_al_entrenar",
+      "termino": "Náuseas al entrenar",
+      "categoria": "Molestias y señales",
+      "definicion": "Sensación de ganas de vomitar durante o tras ejercicio.",
+      "por_que_importa": "Puede relacionarse con intensidad, calor, comida o hidratación.",
+      "que_hacer": "Baja intensidad, enfríate y revisa timing de comida.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "vómitos_tras_ejercicio",
+      "termino": "Vómitos tras ejercicio",
+      "categoria": "Molestias y señales",
+      "definicion": "Expulsión del contenido gástrico tras esfuerzo.",
+      "por_que_importa": "No debería considerarse objetivo ni signo de buena sesión.",
+      "que_hacer": "Para, hidrátate gradualmente y recupera.",
+      "alerta": "Vómitos repetidos, sangre, confusión o deshidratación marcada requieren valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "fiebre",
+      "termino": "Fiebre",
+      "categoria": "Molestias y señales",
+      "definicion": "Elevación de temperatura corporal por enfermedad u otras causas.",
+      "por_que_importa": "Entrenar fuerte con fiebre aumenta estrés corporal.",
+      "que_hacer": "No hagas entrenamiento intenso con fiebre; prioriza recuperación.",
+      "alerta": "Fiebre alta persistente o síntomas graves requiere atención médica.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "resfriado",
+      "termino": "Resfriado",
+      "categoria": "Molestias y señales",
+      "definicion": "Infección respiratoria viral leve frecuente.",
+      "por_que_importa": "Los síntomas y energía determinan cuánto conviene descansar.",
+      "que_hacer": "Reduce o pausa intensidad y vuelve gradualmente.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "gripe",
+      "termino": "Gripe",
+      "categoria": "Molestias y señales",
+      "definicion": "Infección viral que suele causar síntomas sistémicos más intensos.",
+      "por_que_importa": "Entrenar fuerte mientras estás enfermo puede retrasar recuperación.",
+      "que_hacer": "Descansa y vuelve cuando estés recuperado.",
+      "alerta": "Dificultad respiratoria, dolor torácico o empeoramiento marcado requiere valoración.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "sobreentrenamiento",
+      "termino": "Sobreentrenamiento",
+      "categoria": "Molestias y señales",
+      "definicion": "Síndrome de caída prolongada del rendimiento asociada a carga y recuperación insuficientes.",
+      "por_que_importa": "Es distinto a estar cansado unos días.",
+      "que_hacer": "Requiere reducir carga y valorar otros factores.",
+      "alerta": "Si la fatiga y el deterioro persisten semanas, busca evaluación profesional.",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "overreaching_funcional",
+      "termino": "Overreaching funcional",
+      "categoria": "Molestias y señales",
+      "definicion": "Periodo breve de fatiga planificada que puede mejorar tras recuperar.",
+      "por_que_importa": "Puede usarse en deportistas avanzados.",
+      "que_hacer": "No es necesario para principiantes.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "fatiga_acumulada",
+      "termino": "Fatiga acumulada",
+      "categoria": "Molestias y señales",
+      "definicion": "Descenso de rendimiento por suma de entrenamiento y estrés vital.",
+      "por_que_importa": "Puede preceder a lesión, abandono o enfermedad.",
+      "que_hacer": "Reduce volumen o intensidad y prioriza sueño.",
+      "alerta": "",
+      "tags": [
+        "molestias",
+        "seguridad"
+      ],
+      "fuente_orientativa": "ACSM / orientación general; no diagnóstico"
+    },
+    {
+      "id": "entorno",
+      "termino": "Entorno",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Personas, lugares y normas que rodean tus decisiones.",
+      "por_que_importa": "Puede facilitar o dificultar hábitos sin que te des cuenta.",
+      "que_hacer": "Diseña un entorno que haga fácil entrenar, dormir y comer razonablemente.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "familia",
+      "termino": "Familia",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Red de vínculos familiares y de cuidado.",
+      "por_que_importa": "Las relaciones de apoyo y conexión social se asocian con mejor salud.",
+      "que_hacer": "Invierte tiempo de calidad y construye relaciones seguras.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "familia_tradicional",
+      "termino": "Familia tradicional",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Modelo cultural de familia normalmente entendido como pareja estable y descendencia, aunque su definición varía.",
+      "por_que_importa": "Es un tema de valores y organización social, no un diagnóstico sanitario.",
+      "que_hacer": "Puede debatirse por estabilidad, responsabilidad y transmisión de valores, respetando que existen otras formas familiares capaces de ofrecer apoyo y cuidado.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "amistad",
+      "termino": "Amistad",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Relación de confianza y apoyo elegida.",
+      "por_que_importa": "Las conexiones de calidad protegen bienestar.",
+      "que_hacer": "Busca amistades donde puedas celebrar y también poner límites.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "grupo_de_amigos",
+      "termino": "Grupo de amigos",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Entorno social cercano con normas compartidas.",
+      "por_que_importa": "Tus rutinas se ven influidas por horarios y comportamientos del grupo.",
+      "que_hacer": "No necesitas abandonar amigos para cambiar hábitos; sí aprender a decir no.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "cultura_de_fiesta",
+      "termino": "Cultura de fiesta",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Entorno donde gran parte del ocio gira alrededor de salir, dormir poco y a menudo beber.",
+      "por_que_importa": "Puede competir con sueño, entrenamiento, dinero y recuperación.",
+      "que_hacer": "Decide cuántas noches encajan en tus prioridades y evita que sea tu única forma de socializar.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "consumo_excesivo_de_alcohol",
+      "termino": "Consumo excesivo de alcohol",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Patrón de consumo que eleva riesgos agudos y crónicos.",
+      "por_que_importa": "Puede afectar sueño, juicio, relaciones, lesiones y recuperación.",
+      "que_hacer": "Cuanto menos alcohol, menor riesgo; alterna ocio con planes sin alcohol.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "sexo_casual",
+      "termino": "Sexo casual",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Relaciones sexuales fuera de una relación estable o comprometida.",
+      "por_que_importa": "No es por sí mismo una enfermedad ni un indicador moral de salud; el riesgo depende de consentimiento, protección, sustancias y bienestar emocional.",
+      "que_hacer": "Usa protección, consentimiento claro y decisiones coherentes con tus valores.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "conducta_sexual_de_riesgo",
+      "termino": "Conducta sexual de riesgo",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Conductas que aumentan probabilidad de infecciones, embarazo no planificado o daño.",
+      "por_que_importa": "Alcohol y otras sustancias pueden empeorar juicio y protección.",
+      "que_hacer": "Prioriza consentimiento, preservativo/barreras y decisiones sobrias.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "promiscuidad",
+      "termino": "Promiscuidad",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Término social y moralmente cargado para describir múltiples parejas sexuales.",
+      "por_que_importa": "No es una categoría médica útil por sí sola.",
+      "que_hacer": "Es mejor hablar de número de parejas, protección, consentimiento, compulsividad y cómo encaja la conducta con tus valores.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "presión_de_grupo",
+      "termino": "Presión de grupo",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Influencia del grupo para comportarte de cierta manera.",
+      "por_que_importa": "Puede afectar alcohol, comida, sueño o entrenamiento.",
+      "que_hacer": "Practica respuestas simples y busca aliados dentro del grupo.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "límites",
+      "termino": "Límites",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Reglas personales sobre lo que aceptas y lo que no.",
+      "por_que_importa": "Protegen tiempo, salud y relaciones.",
+      "que_hacer": "Comunícalos de forma clara sin necesidad de justificar cada decisión.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "responsabilidad_personal",
+      "termino": "Responsabilidad personal",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Aceptar tu margen de decisión sin negar circunstancias externas.",
+      "por_que_importa": "Evita tanto victimismo total como culpabilización excesiva.",
+      "que_hacer": "Pregunta: ¿qué parte de esto sí puedo cambiar?",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "comunidad",
+      "termino": "Comunidad",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Red de personas con intereses, espacio o valores compartidos.",
+      "por_que_importa": "Puede ofrecer pertenencia, apoyo y propósito.",
+      "que_hacer": "Participa en deporte, voluntariado, familia o grupos constructivos.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "voluntariado",
+      "termino": "Voluntariado",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Actividad no remunerada en beneficio de otros o la comunidad.",
+      "por_que_importa": "Puede aumentar conexión y sentido.",
+      "que_hacer": "Elige una causa compatible con tu tiempo.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "redes_sociales",
+      "termino": "Redes sociales",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Plataformas digitales de interacción y contenido.",
+      "por_que_importa": "Pueden informar y conectar, pero también intensificar comparación y distracción.",
+      "que_hacer": "Sigue fuentes de calidad y limita cuentas que empeoran tu relación contigo.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "dopamina",
+      "termino": "Dopamina",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Neurotransmisor implicado en motivación, aprendizaje y recompensa.",
+      "por_que_importa": "Se usa de forma simplista en redes como explicación universal.",
+      "que_hacer": "Desconfía de 'detox de dopamina' como explicación total; trabaja hábitos y entorno.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "productividad_tóxica",
+      "termino": "Productividad tóxica",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Presión por ser productivo de forma constante, ignorando descanso.",
+      "por_que_importa": "Puede convertir salud y entrenamiento en otra obligación rígida.",
+      "que_hacer": "Programa descanso y tiempo social como parte de una vida sostenible.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    },
+    {
+      "id": "disciplina_vs_obsesión",
+      "termino": "Disciplina vs obsesión",
+      "categoria": "Sociedad, hábitos y relaciones",
+      "definicion": "Disciplina sirve a tus valores; obsesión puede empezar a dominar tu vida.",
+      "por_que_importa": "La misma conducta externa puede tener motivaciones muy distintas.",
+      "que_hacer": "Pregúntate si puedes adaptar el plan sin culpa intensa.",
+      "alerta": "",
+      "tags": [
+        "sociedad",
+        "habitos"
+      ],
+      "fuente_orientativa": "WHO / CDC / Surgeon General social connection"
+    }
+  ]
+}
