@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "nota": "Historias resumidas a partir de fuentes oficiales o institucionales. Las 'idea_clave' y 'lecciones' son redacción propia de FitPragmatic. Solo los campos 'cita_verificada' deben mostrarse como cita textual.",
+  "total": 15,
+  "referentes": [
+    {
+      "id": "david_goggins",
+      "nombre": "David Goggins",
+      "categoria": "Resistencia mental",
+      "ambito": "Deporte / ultrarresistencia",
+      "historia": "Antes de convertirse en figura de la ultrarresistencia, pasó por formación militar de élite. Su web oficial destaca que completó formación como Navy SEAL, Army Ranger y Air Force Tactical Air Controller; también registra más de 70 pruebas de resistencia y un antiguo récord de 4.030 dominadas en 17 horas.",
+      "lecciones": [
+        "La disciplina puede sostenerte cuando la motivación desaparece.",
+        "La incomodidad no siempre significa que debas parar; el dolor de lesión sí merece respeto.",
+        "La honestidad sobre tus excusas puede ser más útil que el discurso motivacional."
+      ],
+      "idea_clave": "Haz una cosa incómoda pero razonable que te acerque a tu objetivo; no conviertas el daño físico en una medalla.",
+      "fuente": "DavidGoggins.com — About / Athletic Achievements",
+      "verificado": true
+    },
+    {
+      "id": "rafa_nadal",
+      "nombre": "Rafael Nadal",
+      "categoria": "Tenis",
+      "ambito": "Deporte",
+      "historia": "Terminó su carrera con 22 Grand Slam, incluidos 14 Roland Garros. Durante años compitió con problemas físicos recurrentes y una lesión crónica en el pie, adaptando calendario y preparación para poder seguir compitiendo.",
+      "lecciones": [
+        "Juega el siguiente punto, no el partido entero en tu cabeza.",
+        "La humildad competitiva no está reñida con una ambición enorme.",
+        "Adaptar el plan es distinto de abandonar el objetivo."
+      ],
+      "idea_clave": "La constancia también consiste en aceptar que no todos los días puedes rendir igual.",
+      "cita_verificada": "La clave fue que el sufrimiento era menor que mi pasión y mi felicidad por lo que hacía.",
+      "fuente": "ATP Tour bio de Rafael Nadal; Reuters, 29 mayo 2026",
+      "verificado": true
+    },
+    {
+      "id": "serena_williams",
+      "nombre": "Serena Williams",
+      "categoria": "Tenis",
+      "ambito": "Deporte",
+      "historia": "La WTA la reconoce con 23 títulos individuales de Grand Slam y 319 semanas como número uno. Su carrera combina longevidad, presión pública, grandes regresos y una capacidad extraordinaria para competir bajo máxima exigencia.",
+      "lecciones": [
+        "La confianza se entrena igual que la técnica.",
+        "Una carrera larga exige reinventarse.",
+        "Tu identidad puede ser más amplia que tu rendimiento."
+      ],
+      "idea_clave": "No hace falta elegir entre ambición y una vida completa: hay etapas distintas y cada una pide ajustes.",
+      "fuente": "WTA Official — Serena Williams biography",
+      "verificado": true
+    },
+    {
+      "id": "simone_biles",
+      "nombre": "Simone Biles",
+      "categoria": "Gimnasia",
+      "ambito": "Deporte / salud mental",
+      "historia": "En Tokio se retiró de varias pruebas al sufrir los 'twisties', una pérdida peligrosa de orientación aérea. Después regresó al máximo nivel y en París 2024 volvió a ganar grandes títulos.",
+      "lecciones": [
+        "Parar por seguridad también puede ser una decisión de campeona.",
+        "La vuelta se construye cuando recuperas confianza, no cuando la presión externa decide.",
+        "Poner límites no elimina la ambición."
+      ],
+      "idea_clave": "Cuidarte no es rendirte si hacerlo te permite volver de forma segura.",
+      "fuente": "Olympics.com — Simone Biles biography / comeback coverage",
+      "verificado": true
+    },
+    {
+      "id": "michael_phelps",
+      "nombre": "Michael Phelps",
+      "categoria": "Natación",
+      "ambito": "Deporte",
+      "historia": "Es el atleta olímpico más laureado de la historia con 28 medallas, 23 de ellas de oro. Su trayectoria se convirtió en un ejemplo de cómo la repetición de rutinas, la preparación y la longevidad pueden acumular resultados enormes.",
+      "lecciones": [
+        "Los básicos repetidos durante años pueden producir resultados extraordinarios.",
+        "Un objetivo gigante necesita tareas pequeñas y medibles.",
+        "El éxito deportivo no sustituye el cuidado personal."
+      ],
+      "idea_clave": "Lo espectacular suele apoyarse en miles de sesiones nada espectaculares.",
+      "fuente": "Olympics.com — Michael Phelps biography",
+      "verificado": true
+    },
+    {
+      "id": "eliud_kipchoge",
+      "nombre": "Eliud Kipchoge",
+      "categoria": "Running",
+      "ambito": "Deporte",
+      "historia": "Su trayectoria en el maratón se ha construido sobre una combinación de enormes resultados, entrenamiento colectivo y una imagen pública asociada a la sencillez y la constancia.",
+      "lecciones": [
+        "No conviertas cada rodaje en una competición.",
+        "El grupo puede elevar tu disciplina.",
+        "Una preparación sencilla puede sostener metas enormes."
+      ],
+      "idea_clave": "Haz fácil lo que debe ser fácil para poder hacer bien lo que debe ser difícil.",
+      "fuente": "World Athletics — Eliud Kipchoge profile",
+      "verificado": true
+    },
+    {
+      "id": "kobe_bryant",
+      "nombre": "Kobe Bryant",
+      "categoria": "Baloncesto",
+      "ambito": "Deporte",
+      "historia": "Fue una de las grandes figuras del baloncesto estadounidense y ganó dos oros olímpicos con Estados Unidos, en Beijing 2008 y Londres 2012. Su imagen competitiva quedó muy ligada al estudio del juego y la preparación.",
+      "lecciones": [
+        "Estudia tus debilidades en vez de proteger tu ego.",
+        "La preparación también es competición.",
+        "La excelencia se construye en detalles pequeños."
+      ],
+      "idea_clave": "Convierte el error de hoy en el tema concreto del entrenamiento de mañana.",
+      "fuente": "Olympics.com — Kobe Bryant biography",
+      "verificado": true
+    },
+    {
+      "id": "roger_federer",
+      "nombre": "Roger Federer",
+      "categoria": "Tenis",
+      "ambito": "Deporte",
+      "historia": "La ATP registra 103 títulos y 1.251 victorias en su carrera. También destaca que no se retiró a mitad de ninguno de sus 1.526 partidos individuales ni 224 de dobles, una muestra llamativa de durabilidad competitiva.",
+      "lecciones": [
+        "La longevidad exige adaptarte.",
+        "La calma puede ser una ventaja competitiva.",
+        "Cuidar el cuerpo también forma parte del talento."
+      ],
+      "idea_clave": "Piensa en una carrera sostenible, no únicamente en ganar esta semana.",
+      "fuente": "ATP Tour — Roger Federer bio",
+      "verificado": true
+    },
+    {
+      "id": "alex_zanardi",
+      "nombre": "Alex Zanardi",
+      "categoria": "Deporte adaptado",
+      "ambito": "Motor / ciclismo paralímpico",
+      "historia": "Tras un accidente de Champ Car en 2001 perdió ambas piernas. Volvió al deporte de élite y llegó a ganar cuatro oros paralímpicos en ciclismo adaptado, convirtiéndose en una referencia mundial de reinvención.",
+      "lecciones": [
+        "Una vida nueva no tiene por qué ser una vida menor.",
+        "La identidad puede sobrevivir a cambios físicos enormes.",
+        "Empieza por la capacidad que sí tienes hoy."
+      ],
+      "idea_clave": "No intentes recuperar exactamente la vida anterior; construye una siguiente etapa que también merezca la pena.",
+      "fuente": "Olympics.com — Alex Zanardi profile / Paralympic coverage",
+      "verificado": true
+    },
+    {
+      "id": "carolina_marin",
+      "nombre": "Carolina Marín",
+      "categoria": "Bádminton",
+      "ambito": "Deporte",
+      "historia": "Campeona olímpica en Río 2016, atravesó varias lesiones graves de rodilla: una rotura de ligamento cruzado en 2019, otra en 2021 y una nueva lesión durante París 2024. Anunció su retirada en marzo de 2026.",
+      "lecciones": [
+        "La rehabilitación también es entrenamiento.",
+        "Volver varias veces requiere más que motivación puntual.",
+        "Cerrar una etapa no borra lo que conseguiste."
+      ],
+      "idea_clave": "A veces ser fuerte significa reconstruir; otras, aceptar cuándo termina una etapa.",
+      "fuente": "Olympics.com — Carolina Marín injury/comeback and retirement coverage",
+      "verificado": true
+    },
+    {
+      "id": "rebeca_andrade",
+      "nombre": "Rebeca Andrade",
+      "categoria": "Gimnasia",
+      "ambito": "Deporte",
+      "historia": "Sufrió tres roturas de ligamento cruzado anterior entre 2015 y 2019. Aun así regresó a la élite y llegó a París 2024, donde amplió una trayectoria olímpica histórica para Brasil.",
+      "lecciones": [
+        "La paciencia también es una habilidad deportiva.",
+        "Una recaída no obliga a escribir el final.",
+        "La confianza se reconstruye con exposición progresiva."
+      ],
+      "idea_clave": "No vuelvas de golpe: vuelve por fases y deja que cada fase te dé evidencia.",
+      "fuente": "Olympics.com — Rebeca Andrade biography / resilience coverage",
+      "verificado": true
+    },
+    {
+      "id": "malala",
+      "nombre": "Malala Yousafzai",
+      "categoria": "Impacto social",
+      "ambito": "Educación / derechos",
+      "historia": "Empezó a defender públicamente la educación de las niñas en Pakistán siendo muy joven y fue atacada por ello. Continuó su activismo y se convirtió en la persona más joven en recibir el Premio Nobel de la Paz.",
+      "lecciones": [
+        "El propósito puede ser más fuerte que el miedo.",
+        "Una voz individual puede representar a muchas personas.",
+        "La educación es una herramienta práctica de libertad."
+      ],
+      "idea_clave": "Usa tu historia para abrir una puerta a alguien más.",
+      "cita_verificada": "Cuento mi historia no porque sea única, sino porque es la historia de muchas niñas.",
+      "fuente": "Malala Fund — Malala's Story",
+      "verificado": true
+    },
+    {
+      "id": "nelson_mandela",
+      "nombre": "Nelson Mandela",
+      "categoria": "Liderazgo social",
+      "ambito": "Política / reconciliación",
+      "historia": "Pasó 27 años en prisión durante el apartheid y, tras su liberación, participó en la negociación de una transición política que condujo a elecciones democráticas. Compartió el Nobel de la Paz de 1993 con F. W. de Klerk.",
+      "lecciones": [
+        "Una causa grande puede exigir paciencia de años.",
+        "Justicia y venganza no son lo mismo.",
+        "El liderazgo puede consistir en construir una salida común."
+      ],
+      "idea_clave": "No dejes que lo que sufriste decida automáticamente qué clase de persona serás después.",
+      "fuente": "NobelPrize.org — Nelson Mandela biography / speed read",
+      "verificado": true
+    },
+    {
+      "id": "cristiano_ronaldo",
+      "nombre": "Cristiano Ronaldo",
+      "categoria": "Fútbol",
+      "ambito": "Deporte",
+      "historia": "Ha sostenido una carrera de élite durante más de dos décadas. FIFA y UEFA siguen destacando su longevidad y numerosos récords de apariciones y goles en competiciones internacionales y europeas.",
+      "lecciones": [
+        "La longevidad exige adaptar entrenamiento y juego.",
+        "La recuperación forma parte del trabajo.",
+        "Los estándares altos se sostienen con hábitos, no con una semana perfecta."
+      ],
+      "idea_clave": "Si quieres durar, entrena también para seguir pudiendo entrenar mañana.",
+      "fuente": "FIFA / UEFA — perfiles y récords de Cristiano Ronaldo",
+      "verificado": true
+    },
+    {
+      "id": "pau_gasol",
+      "nombre": "Pau Gasol",
+      "categoria": "Baloncesto",
+      "ambito": "Deporte / liderazgo",
+      "historia": "Fue el primer gran referente español en la NBA, compitió en cinco Juegos Olímpicos y entró en el FIBA Hall of Fame. Tras su carrera ha continuado vinculado al liderazgo deportivo internacional.",
+      "lecciones": [
+        "Adaptarte a otro entorno puede ampliar tu nivel.",
+        "El liderazgo también es hacer mejores a los compañeros.",
+        "Construye una identidad que continúe después del deporte."
+      ],
+      "idea_clave": "La carrera importa, pero también qué haces con la experiencia cuando la carrera termina.",
+      "fuente": "FIBA Hall of Fame / Olympics.com — Pau Gasol",
+      "verificado": true
+    }
+  ]
+}
