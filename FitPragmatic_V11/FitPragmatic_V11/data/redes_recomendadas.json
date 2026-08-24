@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "actualizado": "2026-08-19",
+  "nota": "Prioridad a cuentas institucionales u oficiales verificadas; seguir una cuenta no sustituye contrastar información.",
+  "cuentas": [
+    {
+      "nombre": "World Health Organization",
+      "plataforma": "Instagram",
+      "usuario": "@who",
+      "categoria": "Salud global",
+      "por_que": "Información sanitaria y campañas de salud pública.",
+      "url": "https://www.instagram.com/who/"
+    },
+    {
+      "nombre": "American College of Sports Medicine",
+      "plataforma": "Instagram",
+      "usuario": "@acsm1954",
+      "categoria": "Ciencia del ejercicio",
+      "por_que": "Divulgación y recursos de medicina del deporte y ejercicio.",
+      "url": "https://www.instagram.com/acsm1954/"
+    },
+    {
+      "nombre": "Olympic Games",
+      "plataforma": "Instagram",
+      "usuario": "@olympics",
+      "categoria": "Deporte e inspiración",
+      "por_que": "Historias, competiciones y referentes olímpicos.",
+      "url": "https://www.instagram.com/olympics/"
+    },
+    {
+      "nombre": "World Athletics",
+      "plataforma": "Instagram",
+      "usuario": "@worldathletics",
+      "categoria": "Running y atletismo",
+      "por_que": "Atletismo mundial, resultados y contenido de atletas.",
+      "url": "https://www.instagram.com/worldathletics/"
+    },
+    {
+      "nombre": "Athlete365",
+      "plataforma": "Instagram",
+      "usuario": "@athlete365",
+      "categoria": "Rendimiento y bienestar del atleta",
+      "por_que": "Comunidad oficial del ecosistema olímpico con recursos para atletas.",
+      "url": "https://www.instagram.com/athlete365/"
+    },
+    {
+      "nombre": "Comité Olímpico Español",
+      "plataforma": "Instagram",
+      "usuario": "@coe_es",
+      "categoria": "Deporte español",
+      "por_que": "Valores olímpicos y seguimiento del deporte español.",
+      "url": "https://www.instagram.com/coe_es/"
+    },
+    {
+      "nombre": "Consejo Superior de Deportes",
+      "plataforma": "Instagram",
+      "usuario": "@deportegob",
+      "categoria": "Deporte español",
+      "por_que": "Información institucional sobre deporte en España.",
+      "url": "https://www.instagram.com/deportegob/"
+    },
+    {
+      "nombre": "AESAN",
+      "plataforma": "Instagram",
+      "usuario": "@aesangob",
+      "categoria": "Nutrición y seguridad alimentaria",
+      "por_que": "Agencia oficial española de seguridad alimentaria y nutrición.",
+      "url": "https://www.instagram.com/aesangob/"
+    }
+  ]
+}

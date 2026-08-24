@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "temas": [
+    {
+      "id": "seed_01",
+      "titulo": "¿La disciplina es más importante que la motivación?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_02",
+      "titulo": "¿Qué papel debería tener una familia estable en una vida saludable?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_03",
+      "titulo": "¿Normalizamos demasiado el alcohol en la vida social?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_04",
+      "titulo": "¿La cultura de fiesta perjudica nuestros objetivos o depende solo del autocontrol?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_05",
+      "titulo": "¿Se puede buscar alto rendimiento sin caer en obsesión?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_06",
+      "titulo": "¿Las redes sociales ayudan a mejorar o alimentan comparación constante?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_07",
+      "titulo": "¿Es mejor entrenar 3 días sostenibles que planear 6 y fallar 3?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_08",
+      "titulo": "¿Cómo hablar de sexo casual sin moralizar y sin ignorar riesgos?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_09",
+      "titulo": "¿Tenemos demasiado ocio pasivo y poca comunidad real?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    },
+    {
+      "id": "seed_10",
+      "titulo": "¿Debería la preparación mental enseñarse igual que la física?",
+      "categoria": "Debate",
+      "autor_id": "fitpragmatic",
+      "autor_nombre": "FitPragmatic",
+      "fecha": "2026-08-19",
+      "contenido": "Tema abierto para debatir con argumentos, respeto y disposición a escuchar.",
+      "votos": 0,
+      "votantes": [],
+      "comentarios": []
+    }
+  ]
+}
